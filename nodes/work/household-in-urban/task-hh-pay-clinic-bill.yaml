@@ -1,0 +1,66 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-pay-clinic-bill
+name: Pay the clinic's bill
+kind: task
+parent: wf-hh-care-for-sick-member
+work_mode: unpaid
+description: Pay the invoice after the visit.
+classification:
+  onet_dwa:
+  - 4.A.4.c.1.c.4
+  icatus:
+  - '351'
+score_inputs:
+  proxy_occupation: 43-3031.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: A scripted transaction.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-collect-payment
+  flows:
+  - type: money
+    basis: proxy
+    measure:
+      name: medical_share_of_mpce
+      value: 5.91
+      unit: '% of monthly per capita consumption expenditure'
+      geo: IN-urban
+      year: 2023
+    note: Medical spending is the size of this flow.
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: payment
+inputs_from:
+- id: task-clinic-issue-invoice
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: qualitative
+    note: A claim for payment; the amount is set by the clinic's price list.
+  strength: unrated
+  artifact: invoice
+- id: task-hh-track-household-budget
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: amount available
+sources:
+- onet-31-0
+- icatus-2016

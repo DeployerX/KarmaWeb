@@ -1,0 +1,41 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-iron-and-fold
+name: Iron and fold clothes
+kind: task
+parent: wf-hh-do-laundry
+work_mode: unpaid
+description: Press and fold the clean clothes.
+classification:
+  onet_dwa:
+  - 4.A.3.a.3.f.5
+  icatus:
+  - '343'
+score_inputs:
+  proxy_occupation: 51-6011.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Mostly manual.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+inputs_from:
+- id: task-hh-wash-and-dry-clothes
+  flows:
+  - type: goods_materials
+    basis: qualitative
+  strength: unrated
+  artifact: dry clothes
+sources:
+- onet-31-0
+- icatus-2016

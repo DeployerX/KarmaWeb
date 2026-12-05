@@ -1,0 +1,42 @@
+rank,task,name,unit,function,work_mode,stage,score,automatability,repetitiveness,reach_scaled,manual_effort,info_dwa_share,bonus,reach_value_pct,reach_measure,proxy_occupation,candidate_for_bundle
+1,task-clinic-schedule-appointment,Schedule the appointment,unit-clinic-outpatient,fn-clinic-patient-access,paid,active,0.947,1.0,0.9,1.0,0.61,1.0,0.05,6.59,employed_share_pct,43-6013.00,True
+2,task-hh-pay-bill-digital,Pay a bill from a phone,unit-household-in-urban,fn-hh-money-management,unpaid,improved,0.926,1.0,0.91,1.0,0.49,0.0,0.05,53.9,participation_rate_pct,43-3031.00,True
+3,task-hh-pay-clinic-bill,Pay the clinic's bill,unit-household-in-urban,fn-hh-family-health,unpaid,active,0.926,1.0,0.91,1.0,0.49,0.0,0.05,53.9,participation_rate_pct,43-3031.00,True
+4,task-hh-track-household-budget,Track the household budget,unit-household-in-urban,fn-hh-money-management,unpaid,active,0.901,0.75,0.91,1.0,0.49,1.0,0.1,53.9,participation_rate_pct,43-3031.00,True
+5,task-clinic-order-supplies,Order supplies,unit-clinic-outpatient,fn-clinic-supplies,paid,active,0.896,1.0,0.9,1.0,0.61,0.0,0.0,6.59,employed_share_pct,43-6013.00,True
+6,task-hh-plan-meals,Plan the meals,unit-household-in-urban,fn-hh-food-and-meals,unpaid,active,0.894,0.75,0.56,1.0,0.89,1.0,0.1,53.9,participation_rate_pct,35-2014.00,True
+7,task-clinic-collect-patient-details,Collect patient details,unit-clinic-outpatient,fn-clinic-patient-access,paid,active,0.872,0.75,0.9,1.0,0.61,1.0,0.05,6.59,employed_share_pct,43-6013.00,True
+8,task-clinic-create-patient-record,Create the patient record,unit-clinic-outpatient,fn-clinic-patient-access,paid,active,0.872,0.75,0.9,1.0,0.61,1.0,0.05,6.59,employed_share_pct,43-6013.00,True
+9,task-clinic-draft-note-from-audio,Draft the visit note from the consultation audio,unit-clinic-outpatient,fn-clinic-clinical-care,paid,emerging,0.872,0.75,0.9,1.0,0.61,1.0,0.05,6.59,employed_share_pct,43-6013.00,True
+10,task-hh-compare-and-select-groceries,Compare and choose groceries,unit-household-in-urban,fn-hh-food-and-meals,unpaid,active,0.776,0.75,0.76,1.0,0.3,0.0,0.05,53.9,participation_rate_pct,13-1023.00,True
+11,task-clinic-issue-invoice,Issue the invoice,unit-clinic-outpatient,fn-clinic-billing-and-payments,paid,active,0.715,1.0,0.84,0.41,0.27,1.0,0.05,3.01,employed_share_pct,43-3021.00,True
+12,task-clinic-reconcile-payments,Reconcile payments with invoices,unit-clinic-outpatient,fn-clinic-billing-and-payments,paid,active,0.715,1.0,0.84,0.41,0.27,1.0,0.05,3.01,employed_share_pct,43-3021.00,True
+13,task-hh-wash-and-dry-clothes,Wash and dry clothes,unit-household-in-urban,fn-hh-home-upkeep,unpaid,active,0.71,0.5,0.53,1.0,0.64,0.0,0.05,53.9,participation_rate_pct,51-6011.00,True
+14,task-hh-cook-meals,Cook the meals,unit-household-in-urban,fn-hh-food-and-meals,unpaid,active,0.694,0.25,0.56,1.0,0.89,0.0,0.05,53.9,participation_rate_pct,35-2014.00,True
+15,task-hh-book-clinic-appointment,Book a clinic appointment,unit-household-in-urban,fn-hh-family-health,unpaid,active,0.671,0.75,0.9,0.0,0.61,1.0,0.1,24.5,participation_rate_pct,43-6013.00,True
+16,task-hh-clean-indoors,Clean the rooms,unit-household-in-urban,fn-hh-home-upkeep,unpaid,active,0.636,0.25,0.44,1.0,0.76,0.0,0.05,53.9,participation_rate_pct,37-2012.00,True
+17,task-hh-dispose-of-waste,Dispose of waste,unit-household-in-urban,fn-hh-home-upkeep,unpaid,active,0.636,0.25,0.44,1.0,0.76,0.0,0.05,53.9,participation_rate_pct,37-2012.00,True
+18,task-clinic-document-visit,Document the visit,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.635,0.75,0.44,0.43,0.71,1.0,0.05,3.11,employed_share_pct,29-1215.00,True
+19,task-hh-iron-and-fold,Iron and fold clothes,unit-household-in-urban,fn-hh-home-upkeep,unpaid,active,0.635,0.25,0.53,1.0,0.64,0.0,0.05,53.9,participation_rate_pct,51-6011.00,True
+20,task-hh-serve-and-clean-up,Serve the meal and clean up,unit-household-in-urban,fn-hh-food-and-meals,unpaid,active,0.619,0.0,0.56,1.0,0.89,0.0,0.05,53.9,participation_rate_pct,35-2014.00,True
+21,task-hh-store-food,Store and organise the food,unit-household-in-urban,fn-hh-food-and-meals,unpaid,active,0.619,0.0,0.56,1.0,0.89,0.0,0.05,53.9,participation_rate_pct,35-2014.00,True
+22,task-clinic-collect-payment,Collect the payment,unit-clinic-outpatient,fn-clinic-billing-and-payments,paid,active,0.603,1.0,0.69,0.0,0.66,0.0,0.0,1.76,employed_share_pct,43-4171.00,True
+23,task-clinic-send-appointment-reminder,Send an appointment reminder,unit-clinic-outpatient,fn-clinic-patient-access,paid,automated,0.603,1.0,0.69,0.0,0.66,0.0,0.0,1.76,employed_share_pct,43-4171.00,False
+24,task-clinic-code-visit-for-billing,Code the visit for billing,unit-clinic-outpatient,fn-clinic-billing-and-payments,paid,active,0.596,0.75,0.76,0.42,0.38,0.0,0.0,3.07,employed_share_pct,31-9092.00,True
+25,task-clinic-inventory-supplies,Count supplies,unit-clinic-outpatient,fn-clinic-supplies,paid,active,0.596,0.75,0.76,0.42,0.38,0.0,0.0,3.07,employed_share_pct,31-9092.00,True
+26,task-clinic-record-vitals,Record vital signs,unit-clinic-outpatient,fn-clinic-clinical-care,paid,improved,0.571,0.5,0.76,0.42,0.38,1.0,0.05,3.07,employed_share_pct,31-9092.00,True
+27,task-clinic-take-history,Take the patient's history,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.56,0.5,0.44,0.43,0.71,1.0,0.05,3.11,employed_share_pct,29-1215.00,True
+28,task-clinic-receive-appointment-request,Receive an appointment request,unit-clinic-outpatient,fn-clinic-patient-access,paid,active,0.528,0.75,0.69,0.0,0.66,0.0,0.0,1.76,employed_share_pct,43-4171.00,True
+29,task-clinic-order-diagnostic-test,Order a diagnostic test,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.51,0.5,0.44,0.43,0.71,0.0,0.0,3.11,employed_share_pct,29-1215.00,True
+30,task-clinic-refer-patient,Refer the patient onward,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.51,0.5,0.44,0.43,0.71,0.0,0.0,3.11,employed_share_pct,29-1215.00,True
+31,task-clinic-examine-and-diagnose,Examine and diagnose,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.485,0.25,0.44,0.43,0.71,1.0,0.05,3.11,employed_share_pct,29-1215.00,True
+32,task-clinic-prepare-staff-schedule,Prepare the staff roster,unit-clinic-outpatient,fn-clinic-staffing,paid,active,0.47,0.75,0.7,0.01,0.34,0.0,0.0,1.78,employed_share_pct,11-9111.00,True
+33,task-clinic-explain-results-and-plan,Explain results and the plan,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.435,0.25,0.44,0.43,0.71,0.0,0.0,3.11,employed_share_pct,29-1215.00,True
+34,task-clinic-prescribe-treatment,Prescribe treatment,unit-clinic-outpatient,fn-clinic-clinical-care,paid,active,0.435,0.25,0.44,0.43,0.71,0.0,0.0,3.11,employed_share_pct,29-1215.00,True
+35,task-hh-give-medication-as-prescribed,Give medication as prescribed,unit-household-in-urban,fn-hh-family-health,unpaid,active,0.425,0.5,0.64,0.0,0.33,0.0,0.05,24.5,participation_rate_pct,31-1122.00,True
+36,task-hh-notice-symptoms,Notice symptoms in a family member,unit-household-in-urban,fn-hh-family-health,unpaid,active,0.4,0.25,0.64,0.0,0.33,1.0,0.1,24.5,participation_rate_pct,31-1122.00,True
+37,task-clinic-recruit-candidates,Recruit candidates,unit-clinic-outpatient,fn-clinic-staffing,paid,active,0.395,0.5,0.7,0.01,0.34,0.0,0.0,1.78,employed_share_pct,11-9111.00,True
+38,task-hh-supervise-child,Supervise a child,unit-household-in-urban,fn-hh-childcare,unpaid,active,0.326,0.25,0.33,0.0,0.34,1.0,0.1,24.5,participation_rate_pct,39-9011.00,True
+39,task-clinic-hire-staff,Hire staff,unit-clinic-outpatient,fn-clinic-staffing,paid,active,0.32,0.25,0.7,0.01,0.34,0.0,0.0,1.78,employed_share_pct,11-9111.00,True
+40,task-hh-accompany-to-clinic,Accompany the patient to the clinic,unit-household-in-urban,fn-hh-family-health,unpaid,active,0.275,0.0,0.64,0.0,0.33,0.0,0.05,24.5,participation_rate_pct,31-1122.00,True
+41,task-hh-feed-and-care-for-child,Feed and care for a child,unit-household-in-urban,fn-hh-childcare,unpaid,active,0.201,0.0,0.33,0.0,0.34,0.0,0.05,24.5,participation_rate_pct,39-9011.00,True

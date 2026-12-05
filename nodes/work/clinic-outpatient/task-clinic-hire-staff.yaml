@@ -1,0 +1,55 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-hire-staff
+name: Hire staff
+kind: task
+parent: wf-clinic-hire-staff
+work_mode: paid
+description: Interview, choose and employ a new team member.
+classification:
+  onet_dwa:
+  - 4.A.4.c.2.a.3
+score_inputs:
+  proxy_occupation: 11-9111.00
+  reach:
+    measure: employed_share_pct
+    value: 1.78
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 1342 Health services managers, in group 13 Production and specialised services managers
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Paperwork can be automated; the choice rests on judgement and trust.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-prepare-staff-schedule
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: new team member's availability
+- id: unit-type-household
+  flows:
+  - type: time_labour
+    basis: qualitative
+    paid: true
+    note: Paid labour supplied by a person from a household.
+  - type: money
+    basis: qualitative
+    note: Wages.
+  strength: unrated
+  artifact: employment of a household member
+inputs_from:
+- id: task-clinic-recruit-candidates
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: shortlist
+sources:
+- onet-31-0

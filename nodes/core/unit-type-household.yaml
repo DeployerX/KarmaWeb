@@ -1,0 +1,743 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-type-household
+name: Households
+kind: unit_type
+unit_type: household
+sna:
+- S14
+parent: economy
+description: Families and individuals. They consume, supply labour, and also do large amounts of unpaid work such
+  as cooking and care.
+metrics:
+  unpaid_domestic_minutes_per_person_per_day:
+    value: 129
+    unit: minutes per day, persons aged 6+, all of India
+    geo: IN
+    year: 2024
+    source: mospi-tus-2024
+    note: Unpaid domestic services for household members. Male 24, female 236.
+  unpaid_caregiving_minutes_per_person_per_day:
+    value: 30
+    unit: minutes per day, persons aged 6+, all of India
+    geo: IN
+    year: 2024
+    source: mospi-tus-2024
+    note: Unpaid caregiving services for household members. Male 13, female 47.
+  employment_minutes_per_person_per_day:
+    value: 180
+    unit: minutes per day, persons aged 6+, all of India
+    geo: IN
+    year: 2024
+    source: mospi-tus-2024
+    note: For comparison with the unpaid figures. Male 287, female 71.
+  share_of_day_on_unpaid_domestic_and_care_work:
+    value: 11.0
+    unit: '% of 1440 minutes, persons aged 6+, all of India'
+    geo: IN
+    year: 2024
+    source: mospi-tus-2024
+    note: Rural 11.2, urban 10.7, male 2.6, female 19.7.
+supplies_to:
+- id: isic-a
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 55175.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: medium
+  coefficients:
+    share_of_buyer_output: 0.1203
+    share_of_total_compensation: 0.0083
+  source: eurostat-naio-cp1700
+- id: isic-b
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 15273.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.222
+    share_of_total_compensation: 0.0023
+  source: eurostat-naio-cp1700
+- id: isic-c
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 1091605.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: medium
+  coefficients:
+    share_of_buyer_output: 0.1802
+    share_of_total_compensation: 0.1651
+  source: eurostat-naio-cp1700
+- id: isic-d
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 62758.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: medium
+  coefficients:
+    share_of_buyer_output: 0.1106
+    share_of_total_compensation: 0.0095
+  source: eurostat-naio-cp1700
+- id: isic-e
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 71842.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.2299
+    share_of_total_compensation: 0.0109
+  source: eurostat-naio-cp1700
+- id: isic-f
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 369447.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.2052
+    share_of_total_compensation: 0.0559
+  source: eurostat-naio-cp1700
+- id: isic-g
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 757412.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.2886
+    share_of_total_compensation: 0.1145
+  source: eurostat-naio-cp1700
+- id: isic-h
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 358569.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.2496
+    share_of_total_compensation: 0.0542
+  source: eurostat-naio-cp1700
+- id: isic-i
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 154534.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.3326
+    share_of_total_compensation: 0.0234
+  source: eurostat-naio-cp1700
+- id: isic-j
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 343956.7
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.249
+    share_of_total_compensation: 0.052
+  source: eurostat-naio-cp1700
+- id: isic-k
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 279249.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.2293
+    share_of_total_compensation: 0.0422
+  source: eurostat-naio-cp1700
+- id: isic-m
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 558608.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.3008
+    share_of_total_compensation: 0.0845
+  source: eurostat-naio-cp1700
+- id: isic-n
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 367642.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.3393
+    share_of_total_compensation: 0.0556
+  source: eurostat-naio-cp1700
+- id: isic-o
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 570214.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.5136
+    share_of_total_compensation: 0.0862
+  source: eurostat-naio-cp1700
+- id: isic-p
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 498504.3
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.6687
+    share_of_total_compensation: 0.0754
+  source: eurostat-naio-cp1700
+- id: isic-q
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 728273.7
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.4994
+    share_of_total_compensation: 0.1101
+  source: eurostat-naio-cp1700
+- id: isic-r
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 83336.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.3202
+    share_of_total_compensation: 0.0126
+  source: eurostat-naio-cp1700
+- id: isic-s
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 113073.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 0.372
+    share_of_total_compensation: 0.0171
+  source: eurostat-naio-cp1700
+- id: isic-t
+  layer: labour
+  flows:
+  - type: time_labour
+    paid: true
+    basis: measured
+    measure:
+      name: compensation_of_employees
+      value: 40971.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Compensation of employees paid by the sector, as the money value of paid labour. Hours are not in this
+      table.
+  strength: high
+  coefficients:
+    share_of_buyer_output: 1.0
+    share_of_total_compensation: 0.0062
+  source: eurostat-naio-cp1700
+depends_on:
+- id: isic-a
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 130219.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: goods_materials
+    basis: qualitative
+    note: ISIC section A produces goods and materials; no physical quantity is attached here.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0215
+    share_of_seller_total_use: 0.2597
+  source: eurostat-naio-cp1700
+- id: isic-b
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 13809.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: goods_materials
+    basis: qualitative
+    note: ISIC section B produces goods and materials; no physical quantity is attached here.
+  strength: low
+  coefficients:
+    share_of_institution_spend: 0.0023
+    share_of_seller_total_use: 0.0533
+  source: eurostat-naio-cp1700
+- id: isic-c
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 1363168.5
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: goods_materials
+    basis: qualitative
+    note: ISIC section C produces goods and materials; no physical quantity is attached here.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.2248
+    share_of_seller_total_use: 0.1955
+  source: eurostat-naio-cp1700
+- id: isic-d
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 172605.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: energy
+    basis: qualitative
+    note: ISIC section D produces energy; no physical quantity is attached here.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0285
+    share_of_seller_total_use: 0.3014
+  source: eurostat-naio-cp1700
+- id: isic-d
+  layer: energy
+  flows:
+  - type: energy
+    basis: measured
+    measure:
+      name: final_energy_consumption
+      value: 10123918.3
+      unit: TJ
+      geo: EU27
+      year: 2022
+    note: 'User group in the energy balance: households. The supplier is the energy system as a whole; ISIC D is
+      the node that stands for it.'
+  strength: high
+  coefficients:
+    share_of_final_energy_use: 0.2681
+  source: eurostat-nrg-bal-c
+- id: isic-e
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 70340.3
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0116
+    share_of_seller_total_use: 0.2226
+  source: eurostat-naio-cp1700
+- id: isic-g
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 1035561.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.1708
+    share_of_seller_total_use: 0.3542
+  source: eurostat-naio-cp1700
+- id: isic-h
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 182751.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_institution_spend: 0.0301
+    share_of_seller_total_use: 0.1157
+  source: eurostat-naio-cp1700
+- id: isic-i
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 361664.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0597
+    share_of_seller_total_use: 0.7778
+  source: eurostat-naio-cp1700
+- id: isic-j
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 206493.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: information
+    basis: proxy
+    measure:
+      name: money_flow_for_information_and_communication_products
+      value: 206493.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Spending on information and communication products stands in for the information carried.
+  strength: medium
+  coefficients:
+    share_of_institution_spend: 0.0341
+    share_of_seller_total_use: 0.137
+  source: eurostat-naio-cp1700
+- id: isic-k
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 369143.3
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0609
+    share_of_seller_total_use: 0.2629
+  source: eurostat-naio-cp1700
+- id: isic-l
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 1305085.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.2153
+    share_of_seller_total_use: 0.686
+  source: eurostat-naio-cp1700
+- id: isic-n
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 105023.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_institution_spend: 0.0173
+    share_of_seller_total_use: 0.0901
+  source: eurostat-naio-cp1700
+- id: isic-p
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 83074.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_institution_spend: 0.0137
+    share_of_seller_total_use: 0.1112
+  source: eurostat-naio-cp1700
+- id: isic-q
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 273749.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_institution_spend: 0.0452
+    share_of_seller_total_use: 0.1875
+  source: eurostat-naio-cp1700
+- id: isic-r
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 91302.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0151
+    share_of_seller_total_use: 0.3459
+  source: eurostat-naio-cp1700
+- id: isic-s
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 133852.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0221
+    share_of_seller_total_use: 0.4427
+  source: eurostat-naio-cp1700
+- id: isic-t
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 39013.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0064
+    share_of_seller_total_use: 0.9521
+  source: eurostat-naio-cp1700
+inputs_from:
+- id: task-clinic-hire-staff
+  flows:
+  - type: time_labour
+    basis: qualitative
+    paid: true
+    note: Paid labour supplied by a person from a household.
+  - type: money
+    basis: qualitative
+    note: Wages.
+  strength: unrated
+  artifact: employment of a household member
+sources:
+- sna-2008

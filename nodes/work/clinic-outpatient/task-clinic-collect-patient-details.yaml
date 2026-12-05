@@ -1,0 +1,55 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-collect-patient-details
+name: Collect patient details
+kind: task
+parent: wf-clinic-register-patient
+work_mode: paid
+description: Ask for or scan identity, contact and insurance details at the first visit.
+classification:
+  onet_dwa:
+  - 4.A.1.a.1.w.1
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: employed_share_pct
+    value: 6.59
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3344 Medical secretaries, in group 33 Business and administration associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Forms, ID scanning and pre-visit links can capture this; consent and identity checks need a person
+      for edge cases.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-create-patient-record
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: identity and contact details
+inputs_from:
+- id: task-hh-accompany-to-clinic
+  flows:
+  - type: information
+    basis: qualitative
+  - type: time_labour
+    basis: proxy
+    paid: false
+    measure:
+      name: unpaid_caregiving_minutes_per_person_per_day
+      value: 29
+      unit: minutes per day, persons aged 6+, urban India
+      geo: IN-urban
+      year: 2024
+    note: Unpaid caregiving time is the size of this flow; the figure covers all caregiving, not only accompanying.
+  strength: unrated
+  artifact: the patient and their details
+sources:
+- onet-31-0

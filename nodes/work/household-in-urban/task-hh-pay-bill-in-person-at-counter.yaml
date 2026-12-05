@@ -1,0 +1,40 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-pay-bill-in-person-at-counter
+name: Pay a bill in person at a counter
+kind: task
+parent: wf-hh-pay-bills
+work_mode: unpaid
+description: Travel to an office or counter, queue and pay by cash or cheque.
+classification:
+  onet_dwa:
+  - 4.A.4.c.1.c.4
+  icatus:
+  - '351'
+score_inputs:
+  proxy_occupation: 43-3031.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: Replaced by remote payment; nothing left to automate in the queue itself.
+lifecycle:
+  stage: obsolete
+  note: In the urban segment this step is being replaced by app-based payment. PIB reports UPI, launched on 11 April
+    2016, at 24,162 crore transactions in FY 2025-26; it does not itself say that counters are obsolete, and some
+    counters remain in use.
+  evidence: plausible
+  since: '2016'
+  sources:
+  - pib-upi-decade-2026
+  replaced_by: task-hh-pay-bill-digital
+sources:
+- onet-31-0
+- icatus-2016

@@ -1,0 +1,33 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-enter-note-into-record
+name: Type the note into the record afterwards
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Re-enter the paper note into the electronic record after the visit.
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.k.4
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: employed_share_pct
+    value: 6.59
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3344 Medical secretaries, in group 33 Business and administration associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Pure re-keying that disappears when the note is written once.
+lifecycle:
+  stage: merged
+  note: The second keying step was removed once clinicians wrote notes directly in the record. The year is approximate
+    and needs a citation.
+  evidence: plausible
+  since: '2010'
+  merged_into: task-clinic-document-visit
+sources:
+- onet-31-0

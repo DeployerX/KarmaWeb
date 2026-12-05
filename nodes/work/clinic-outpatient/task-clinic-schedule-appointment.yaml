@@ -1,0 +1,50 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-schedule-appointment
+name: Schedule the appointment
+kind: task
+parent: wf-clinic-book-appointment
+work_mode: paid
+description: Match the request to a clinician's open slot and confirm it.
+classification:
+  onet_dwa:
+  - 4.A.2.b.5.c.2
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: employed_share_pct
+    value: 6.59
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3344 Medical secretaries, in group 33 Business and administration associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: A rule-based calendar problem with clear constraints.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-send-appointment-reminder
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: confirmed slot
+inputs_from:
+- id: task-clinic-receive-appointment-request
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: appointment request (patient, preferred time, reason)
+- id: task-clinic-prepare-staff-schedule
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: clinician availability
+sources:
+- onet-31-0

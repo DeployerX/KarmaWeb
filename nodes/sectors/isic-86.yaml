@@ -1,0 +1,20 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-86
+name: Human health activities
+kind: industry
+level: division
+parent: isic-q
+description: Hospitals, medical and dental practice, and other human health activities.
+codes:
+  isic: '86'
+  nic: '86'
+metrics:
+  micro_enterprises:
+    value: 2105956.0
+    unit: enterprises with 0-9 persons employed (NACE Q86)
+    geo: EU27
+    year: 2023
+    source: eurostat-sbs-sc-ovw
+sources:
+- isic-rev4
+- nic-2008

@@ -1,0 +1,452 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-type-rest-of-world
+name: Rest of the world
+kind: unit_type
+unit_type: rest_of_world
+sna:
+- S2
+parent: economy
+description: 'Units outside the territory: the source of imports and the buyer of exports.'
+supplies_to:
+- id: isic-a
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 18146.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0733
+  source: eurostat-naio-cp1700
+- id: isic-b
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 3729.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_buyer_inputs: 0.1029
+  source: eurostat-naio-cp1700
+- id: isic-c
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 667563.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_buyer_inputs: 0.1629
+  source: eurostat-naio-cp1700
+- id: isic-d
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 45271.3
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_buyer_inputs: 0.1239
+  source: eurostat-naio-cp1700
+- id: isic-e
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 10263.5
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0598
+  source: eurostat-naio-cp1700
+- id: isic-f
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 69923.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.063
+  source: eurostat-naio-cp1700
+- id: isic-g
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 108925.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0884
+  source: eurostat-naio-cp1700
+- id: isic-h
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 89950.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_buyer_inputs: 0.1078
+  source: eurostat-naio-cp1700
+- id: isic-i
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 14483.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0591
+  source: eurostat-naio-cp1700
+- id: isic-j
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 123306.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_buyer_inputs: 0.1724
+  source: eurostat-naio-cp1700
+- id: isic-k
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 73600.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_buyer_inputs: 0.1184
+  source: eurostat-naio-cp1700
+- id: isic-m
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 84407.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0961
+  source: eurostat-naio-cp1700
+- id: isic-n
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 43770.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0915
+  source: eurostat-naio-cp1700
+- id: isic-o
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 19707.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.063
+  source: eurostat-naio-cp1700
+- id: isic-p
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 6805.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0511
+  source: eurostat-naio-cp1700
+- id: isic-q
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 41458.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.0905
+  source: eurostat-naio-cp1700
+- id: isic-r
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 10075.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.084
+  source: eurostat-naio-cp1700
+- id: isic-s
+  layer: import
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 9068.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_buyer_inputs: 0.078
+  source: eurostat-naio-cp1700
+depends_on:
+- id: isic-a
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 28502.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: goods_materials
+    basis: qualitative
+    note: ISIC section A produces goods and materials; no physical quantity is attached here.
+  strength: low
+  coefficients:
+    share_of_total_exports: 0.0111
+    share_of_seller_total_use: 0.0568
+  source: eurostat-naio-cp1700
+- id: isic-c
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 1428386.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: goods_materials
+    basis: qualitative
+    note: ISIC section C produces goods and materials; no physical quantity is attached here.
+  strength: high
+  coefficients:
+    share_of_total_exports: 0.5547
+    share_of_seller_total_use: 0.2049
+  source: eurostat-naio-cp1700
+- id: isic-g
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 195368.6
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_total_exports: 0.0759
+    share_of_seller_total_use: 0.0668
+  source: eurostat-naio-cp1700
+- id: isic-h
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 242880.2
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_total_exports: 0.0943
+    share_of_seller_total_use: 0.1538
+  source: eurostat-naio-cp1700
+- id: isic-j
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 206504.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  - type: information
+    basis: proxy
+    measure:
+      name: money_flow_for_information_and_communication_products
+      value: 206504.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Spending on information and communication products stands in for the information carried.
+  strength: medium
+  coefficients:
+    share_of_total_exports: 0.0802
+    share_of_seller_total_use: 0.137
+  source: eurostat-naio-cp1700
+- id: isic-k
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 110093.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_total_exports: 0.0428
+    share_of_seller_total_use: 0.0784
+  source: eurostat-naio-cp1700
+- id: isic-m
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 210448.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_total_exports: 0.0817
+    share_of_seller_total_use: 0.1073
+  source: eurostat-naio-cp1700
+- id: isic-n
+  layer: export
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 103837.5
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_total_exports: 0.0403
+    share_of_seller_total_use: 0.0891
+  source: eurostat-naio-cp1700
+sources:
+- sna-2008

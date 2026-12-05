@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-clinic-book-appointment
+name: Book an appointment
+kind: workflow
+parent: fn-clinic-patient-access
+work_mode: paid
+description: From a patient's request to a confirmed, reminded slot.

@@ -1,0 +1,45 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-receive-appointment-request
+name: Receive an appointment request
+kind: task
+parent: wf-clinic-book-appointment
+work_mode: paid
+description: Answer the phone, a walk-in or a message and note who wants to be seen, when and why.
+classification:
+  onet_dwa:
+  - 4.A.4.a.3.c.11
+  - 4.A.4.a.5.j.2
+score_inputs:
+  proxy_occupation: 43-4171.00
+  reach:
+    measure: employed_share_pct
+    value: 1.76
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 4226 Receptionists (general), in group 42 Customer services clerks
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Voice and chat assistants can take routine requests; urgent or unclear cases must pass to a person.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-schedule-appointment
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: appointment request (patient, preferred time, reason)
+inputs_from:
+- id: task-hh-book-clinic-appointment
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: appointment request
+sources:
+- onet-31-0

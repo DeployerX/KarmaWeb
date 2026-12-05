@@ -1,0 +1,23 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-8620
+name: Medical and dental practice activities
+kind: industry
+level: class
+parent: isic-86
+description: Medical and dental practice in private practice, group practices, hospital outpatient clinics and clinics
+  attached to firms, schools or care homes, and in patients' homes.
+codes:
+  isic: '8620'
+  nic: '8620'
+  nic_subclass:
+  - '86201'
+  - '86202'
+  naics:
+  - '6211'
+  - '6212'
+sources:
+- isic-rev4
+- nic-2008
+- naics-2022
+notes: NIC 86201 = Medical practice activities, 86202 = Dental practice activities (NIC 2008). NAICS 2022 6211 =
+  Offices of Physicians, 6212 = Offices of Dentists.

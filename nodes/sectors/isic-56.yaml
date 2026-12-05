@@ -1,0 +1,20 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-56
+name: Food and beverage service activities
+kind: industry
+level: division
+parent: isic-i
+description: Restaurants, mobile food service, event catering and beverage serving.
+codes:
+  isic: '56'
+  nic: '56'
+metrics:
+  micro_enterprises:
+    value: 1396135.0
+    unit: enterprises with 0-9 persons employed (NACE I56)
+    geo: EU27
+    year: 2023
+    source: eurostat-sbs-sc-ovw
+sources:
+- isic-rev4
+- nic-2008

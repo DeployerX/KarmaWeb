@@ -1,0 +1,11 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: fn-hh-money-management
+name: Money management
+kind: function
+parent: unit-household-in-urban
+description: Budgeting and paying the household's bills.
+classification:
+  icatus:
+  - '35'
+sources:
+- icatus-2016

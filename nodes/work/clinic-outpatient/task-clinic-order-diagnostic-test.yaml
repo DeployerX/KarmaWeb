@@ -1,0 +1,44 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-order-diagnostic-test
+name: Order a diagnostic test
+kind: task
+parent: wf-clinic-prescribe-and-refer
+work_mode: paid
+description: Request a lab test or scan when the history calls for it.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.b.1
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Order sets can be suggested automatically; the clinician decides.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-examine-and-diagnose
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: test results
+inputs_from:
+- id: task-clinic-take-history
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: history and suspected causes
+sources:
+- onet-31-0

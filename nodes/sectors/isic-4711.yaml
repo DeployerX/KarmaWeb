@@ -1,0 +1,22 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-4711
+name: Retail sale in non-specialized stores with food, beverages or tobacco predominating
+kind: industry
+level: class
+parent: isic-47
+description: General stores whose main sales are food, beverages or tobacco, with some other lines such as clothing,
+  appliances or hardware.
+codes:
+  isic: '4711'
+  nic: '4711'
+  nic_subclass:
+  - '47110'
+  naics:
+  - '445131'
+  - '445110'
+sources:
+- isic-rev4
+- nic-2008
+- naics-2022
+notes: 'NAICS has no single equivalent: 445131 Convenience Retailers and 445110 Supermarkets and Other Grocery Retailers
+  (except Convenience Retailers) are the nearest.'

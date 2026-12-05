@@ -1,0 +1,60 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-track-household-budget
+name: Track the household budget
+kind: task
+parent: wf-hh-pay-bills
+work_mode: unpaid
+description: Keep an eye on income, spending and what is due.
+classification:
+  onet_dwa:
+  - 4.A.1.a.2.c.1
+  icatus:
+  - '352'
+score_inputs:
+  proxy_occupation: 43-3031.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Categorising spending and forecasting bills suits automation.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-pay-bill-digital
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: bill due
+- id: task-hh-pay-clinic-bill
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: amount available
+- id: task-hh-compare-and-select-groceries
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: budget limit
+inputs_from:
+- id: task-hh-pay-bill-digital
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: payment confirmation
+sources:
+- onet-31-0
+- icatus-2016

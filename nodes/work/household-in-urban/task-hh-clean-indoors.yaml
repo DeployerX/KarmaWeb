@@ -1,0 +1,42 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-clean-indoors
+name: Clean the rooms
+kind: task
+parent: wf-hh-clean-home
+work_mode: unpaid
+description: Sweep, mop and wipe the rooms.
+classification:
+  onet_dwa:
+  - 4.A.3.a.1.c.11
+  icatus:
+  - '321'
+score_inputs:
+  proxy_occupation: 37-2012.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Robot vacuums cover floors only.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-dispose-of-waste
+  flows:
+  - type: goods_materials
+    basis: qualitative
+    note: Dust and rubbish.
+  strength: unrated
+  artifact: waste
+sources:
+- onet-31-0
+- icatus-2016

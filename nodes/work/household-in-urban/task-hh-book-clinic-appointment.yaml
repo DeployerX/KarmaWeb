@@ -1,0 +1,48 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-book-clinic-appointment
+name: Book a clinic appointment
+kind: task
+parent: wf-hh-care-for-sick-member
+work_mode: unpaid
+description: Call or message the clinic and agree a time.
+classification:
+  onet_dwa:
+  - 4.A.2.b.5.c.1
+  icatus:
+  - '426'
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: participation_rate_pct
+    value: 24.5
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 4 (unpaid caregiving services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Online booking and assistants can do the whole exchange.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-receive-appointment-request
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: appointment request
+inputs_from:
+- id: task-hh-notice-symptoms
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: symptoms and urgency
+sources:
+- onet-31-0
+- icatus-2016

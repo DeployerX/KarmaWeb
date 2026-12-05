@@ -1,0 +1,39 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-clinic-outpatient
+name: Outpatient clinic (independent medical practice)
+kind: unit
+unit_type: business
+parent: unit-type-business
+industries:
+- isic-8620
+- isic-q
+description: 'A small practice where patients are seen without an overnight stay: one to a few clinicians, a few
+  support staff, no inpatient beds. Examples are a family doctor''s clinic or a dental practice.'
+metrics:
+  micro_enterprises_in_division_86:
+    value: 2105956.0
+    unit: enterprises with 0-9 persons employed (NACE Q86, human health activities)
+    geo: EU27
+    year: 2023
+    source: eurostat-sbs-sc-ovw
+    note: Division level, so it also counts hospitals' smallest peers and other health practices. It sizes the market;
+      it is not a count of clinics.
+ai_needs:
+- Take and schedule appointment requests by phone, chat or message without a receptionist on every call.
+- Draft visit notes and billing codes from the consultation so clinicians review rather than type.
+- Send reminders, collect payment and reconcile it automatically.
+- Keep stock of consumables and reorder before they run out.
+country_variants:
+- country: IN
+  codes:
+    nic: '8620'
+    nic_subclass:
+    - '86201'
+    - '86202'
+  notes: In India the same unit falls under NIC 86201 (medical practice) or 86202 (dental practice). Payment tasks
+    add UPI and cash alongside cards. India-specific workflows are still to be added by regional contributors.
+sources:
+- isic-rev4
+- nic-2008
+- naics-2022
+- eurostat-sbs-sc-ovw

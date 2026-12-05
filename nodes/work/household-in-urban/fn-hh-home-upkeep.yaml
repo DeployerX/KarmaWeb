@@ -1,0 +1,12 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: fn-hh-home-upkeep
+name: Home upkeep and laundry
+kind: function
+parent: unit-household-in-urban
+description: Cleaning the home, disposing of waste and caring for clothes.
+classification:
+  icatus:
+  - '32'
+  - '34'
+sources:
+- icatus-2016

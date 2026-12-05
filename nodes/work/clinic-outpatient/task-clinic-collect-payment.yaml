@@ -1,0 +1,56 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-collect-payment
+name: Collect the payment
+kind: task
+parent: wf-clinic-bill-visit
+work_mode: paid
+description: Receive the payment by card, transfer or cash and record it.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.d.1
+score_inputs:
+  proxy_occupation: 43-4171.00
+  reach:
+    measure: employed_share_pct
+    value: 1.76
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 4226 Receptionists (general), in group 42 Customer services clerks
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: Digital payments confirm themselves; cash needs a person.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-reconcile-payments
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: qualitative
+    note: Money received, matched later against invoices.
+  strength: unrated
+  artifact: payment record
+inputs_from:
+- id: task-hh-pay-clinic-bill
+  flows:
+  - type: money
+    basis: proxy
+    measure:
+      name: medical_share_of_mpce
+      value: 5.91
+      unit: '% of monthly per capita consumption expenditure'
+      geo: IN-urban
+      year: 2023
+    note: Medical spending is the size of this flow.
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: payment
+sources:
+- onet-31-0

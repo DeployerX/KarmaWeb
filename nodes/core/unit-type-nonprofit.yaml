@@ -1,0 +1,80 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-type-nonprofit
+name: Non-profit institutions serving households
+kind: unit_type
+unit_type: nonprofit
+sna:
+- S15
+parent: economy
+description: Charities, associations, clubs and religious bodies that serve households and do not sell for profit.
+depends_on:
+- id: isic-p
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 24689.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: medium
+  coefficients:
+    share_of_institution_spend: 0.1339
+    share_of_seller_total_use: 0.0331
+  source: eurostat-naio-cp1700
+- id: isic-q
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 63194.4
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.3428
+    share_of_seller_total_use: 0.0433
+  source: eurostat-naio-cp1700
+- id: isic-r
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 16527.0
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_institution_spend: 0.0897
+    share_of_seller_total_use: 0.0626
+  source: eurostat-naio-cp1700
+- id: isic-s
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 72542.3
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.3935
+    share_of_seller_total_use: 0.2399
+  source: eurostat-naio-cp1700
+sources:
+- sna-2008

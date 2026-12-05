@@ -1,0 +1,42 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-wash-and-dry-clothes
+name: Wash and dry clothes
+kind: task
+parent: wf-hh-do-laundry
+work_mode: unpaid
+description: Wash by hand or machine and hang the clothes to dry.
+classification:
+  onet_dwa:
+  - 4.A.3.a.1.h.2
+  icatus:
+  - '341'
+  - '342'
+score_inputs:
+  proxy_occupation: 51-6011.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Machines do the washing; loading and hanging are manual.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-iron-and-fold
+  flows:
+  - type: goods_materials
+    basis: qualitative
+  strength: unrated
+  artifact: dry clothes
+sources:
+- onet-31-0
+- icatus-2016

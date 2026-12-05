@@ -1,0 +1,33 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-write-paper-case-note
+name: Write the case note on paper
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Handwrite the findings in the patient's paper file.
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.k.4
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Digitising it is the step that matters; handwriting is hard to automate directly.
+lifecycle:
+  stage: merged
+  note: Paper notes and the later typing-up step were folded into one action, documenting the visit in the record.
+    The year is approximate and needs a citation.
+  evidence: plausible
+  since: '2010'
+  merged_into: task-clinic-document-visit
+sources:
+- onet-31-0

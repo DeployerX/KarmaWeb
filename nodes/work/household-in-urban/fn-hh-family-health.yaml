@@ -1,0 +1,13 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: fn-hh-family-health
+name: Family health care
+kind: function
+parent: unit-household-in-urban
+description: Noticing illness, arranging care, giving medicine and paying for it.
+classification:
+  icatus:
+  - '41'
+  - '42'
+  - '35'
+sources:
+- icatus-2016

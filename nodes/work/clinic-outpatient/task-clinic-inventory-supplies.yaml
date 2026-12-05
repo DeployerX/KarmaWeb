@@ -1,0 +1,38 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-inventory-supplies
+name: Count supplies
+kind: task
+parent: wf-clinic-restock-supplies
+work_mode: paid
+description: Check stock of gloves, syringes, medicines and consumables.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.g.3
+score_inputs:
+  proxy_occupation: 31-9092.00
+  reach:
+    measure: employed_share_pct
+    value: 3.07
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3256 Medical assistants, in group 32 Health associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Counting by barcode or usage logs can replace manual counts; shelves still need a person for physical
+      checks.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-order-supplies
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: stock levels
+sources:
+- onet-31-0

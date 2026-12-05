@@ -1,0 +1,40 @@
+onet_soc,title,element_id,element_name,role_in_scoring,context_value_1_to_5,n_respondents,date
+11-9111.00,Medical and Health Services Managers,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.36,28,08/2022
+11-9111.00,Medical and Health Services Managers,4.C.3.b.2,Degree of Automation,degree_of_automation,2.86,28,08/2022
+11-9111.00,Medical and Health Services Managers,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,3.79,28,08/2022
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.21,19,08/2025
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",4.C.3.b.2,Degree of Automation,degree_of_automation,2.89,18,08/2025
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,4.05,19,08/2025
+29-1215.00,Family Medicine Physicians,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,3.84,21,08/2020
+29-1215.00,Family Medicine Physicians,4.C.3.b.2,Degree of Automation,degree_of_automation,2.33,20,08/2020
+29-1215.00,Family Medicine Physicians,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,2.77,21,08/2020
+31-1122.00,Personal Care Aides,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.31,23,08/2023
+31-1122.00,Personal Care Aides,4.C.3.b.2,Degree of Automation,degree_of_automation,2.22,22,08/2023
+31-1122.00,Personal Care Aides,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,3.55,24,08/2023
+31-9092.00,Medical Assistants,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.51,20,08/2021
+31-9092.00,Medical Assistants,4.C.3.b.2,Degree of Automation,degree_of_automation,2.06,19,08/2021
+31-9092.00,Medical Assistants,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,4.04,19,08/2021
+35-2014.00,"Cooks, Restaurant",4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,4.55,23,08/2025
+35-2014.00,"Cooks, Restaurant",4.C.3.b.2,Degree of Automation,degree_of_automation,2.30,23,08/2025
+35-2014.00,"Cooks, Restaurant",4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,3.26,22,08/2025
+37-2012.00,Maids and Housekeeping Cleaners,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,4.04,27,08/2020
+37-2012.00,Maids and Housekeeping Cleaners,4.C.3.b.2,Degree of Automation,degree_of_automation,2.06,28,08/2020
+37-2012.00,Maids and Housekeeping Cleaners,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,2.74,26,08/2020
+39-9011.00,Childcare Workers,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.36,62,08/2018
+39-9011.00,Childcare Workers,4.C.3.b.2,Degree of Automation,degree_of_automation,1.79,61,08/2018
+39-9011.00,Childcare Workers,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,2.33,63,08/2018
+43-3021.00,Billing and Posting Clerks,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.07,27,08/2026
+43-3021.00,Billing and Posting Clerks,4.C.3.b.2,Degree of Automation,degree_of_automation,2.75,30,08/2026
+43-3021.00,Billing and Posting Clerks,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,4.36,30,08/2026
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,2.96,46,07/2017
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",4.C.3.b.2,Degree of Automation,degree_of_automation,2.36,45,07/2017
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,4.65,46,07/2017
+43-4171.00,Receptionists and Information Clerks,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,3.64,31,08/2023
+43-4171.00,Receptionists and Information Clerks,4.C.3.b.2,Degree of Automation,degree_of_automation,2.32,32,08/2023
+43-4171.00,Receptionists and Information Clerks,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,3.74,32,08/2023
+43-6013.00,Medical Secretaries and Administrative Assistants,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,3.43,30,08/2021
+43-6013.00,Medical Secretaries and Administrative Assistants,4.C.3.b.2,Degree of Automation,degree_of_automation,2.11,30,08/2021
+43-6013.00,Medical Secretaries and Administrative Assistants,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,4.60,30,08/2021
+51-6011.00,Laundry and Dry-Cleaning Workers,4.C.2.d.1.g,"Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls",manual_effort,3.57,30,08/2026
+51-6011.00,Laundry and Dry-Cleaning Workers,4.C.3.b.2,Degree of Automation,degree_of_automation,2.13,30,08/2026
+51-6011.00,Laundry and Dry-Cleaning Workers,4.C.3.b.7,Importance of Repeating Same Tasks,repetitiveness,3.11,30,08/2026

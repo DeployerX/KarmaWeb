@@ -1,0 +1,13 @@
+dataset,segment_dim,segment,coicop,geo,year,unit,per_mille,flag
+hbs_str_t211,,ALL,CP01,EU27_2020,2020,PM,169,e
+hbs_str_t211,,ALL,CP02,EU27_2020,2020,PM,24,e
+hbs_str_t211,,ALL,CP03,EU27_2020,2020,PM,40,e
+hbs_str_t211,,ALL,CP04,EU27_2020,2020,PM,329,e
+hbs_str_t211,,ALL,CP05,EU27_2020,2020,PM,48,e
+hbs_str_t211,,ALL,CP06,EU27_2020,2020,PM,37,e
+hbs_str_t211,,ALL,CP07,EU27_2020,2020,PM,109,e
+hbs_str_t211,,ALL,CP08,EU27_2020,2020,PM,31,e
+hbs_str_t211,,ALL,CP09,EU27_2020,2020,PM,67,e
+hbs_str_t211,,ALL,CP10,EU27_2020,2020,PM,9,e
+hbs_str_t211,,ALL,CP11,EU27_2020,2020,PM,49,e
+hbs_str_t211,,ALL,CP12,EU27_2020,2020,PM,89,e

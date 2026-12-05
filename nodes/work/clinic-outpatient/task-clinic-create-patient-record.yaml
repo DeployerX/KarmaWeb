@@ -1,0 +1,44 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-create-patient-record
+name: Create the patient record
+kind: task
+parent: wf-clinic-register-patient
+work_mode: paid
+description: Open a record and enter the details in the practice's record system.
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.k.5
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: employed_share_pct
+    value: 6.59
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3344 Medical secretaries, in group 33 Business and administration associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Structured data entry that can be filled from a form or scan.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-record-vitals
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: patient record
+inputs_from:
+- id: task-clinic-collect-patient-details
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: identity and contact details
+sources:
+- onet-31-0

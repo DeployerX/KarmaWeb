@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-hh-care-for-sick-member
+name: Care for a sick family member
+kind: workflow
+parent: fn-hh-family-health
+work_mode: unpaid
+description: From noticing symptoms to the clinic visit, medicine and payment, and back to checking recovery.

@@ -1,0 +1,50 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-order-supplies
+name: Order supplies
+kind: task
+parent: wf-clinic-restock-supplies
+work_mode: paid
+description: Place orders with suppliers for what is low.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.e.1
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: employed_share_pct
+    value: 6.59
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3344 Medical secretaries, in group 33 Business and administration associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: Reorder rules and supplier catalogues allow near-automatic ordering.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: unit-type-business
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: qualitative
+    note: Payment due for goods.
+  - type: goods_materials
+    basis: qualitative
+    note: Medical consumables delivered to the clinic.
+  strength: unrated
+  artifact: purchase order to a supplier
+inputs_from:
+- id: task-clinic-inventory-supplies
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: stock levels
+sources:
+- onet-31-0

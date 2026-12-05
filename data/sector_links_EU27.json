@@ -1,0 +1,2641 @@
+{
+ "intermediate_rules": {
+  "min_share": 0.05,
+  "high": 0.2,
+  "medium": 0.1
+ },
+ "own_sector_flows": {
+  "a": {
+   "self_flow_mio_eur": 62874.9
+  },
+  "b": {
+   "self_flow_mio_eur": 5186.2
+  },
+  "c": {
+   "self_flow_mio_eur": 1966006.1
+  },
+  "d": {
+   "self_flow_mio_eur": 148735.9
+  },
+  "e": {
+   "self_flow_mio_eur": 50820.9
+  },
+  "f": {
+   "self_flow_mio_eur": 308006.0
+  },
+  "g": {
+   "self_flow_mio_eur": 202475.8
+  },
+  "h": {
+   "self_flow_mio_eur": 373203.4
+  },
+  "i": {
+   "self_flow_mio_eur": 3802.3
+  },
+  "j": {
+   "self_flow_mio_eur": 284248.6
+  },
+  "k": {
+   "self_flow_mio_eur": 380297.5
+  },
+  "l": {
+   "self_flow_mio_eur": 43629.2
+  },
+  "m": {
+   "self_flow_mio_eur": 308682.0
+  },
+  "n": {
+   "self_flow_mio_eur": 118830.5
+  },
+  "o": {
+   "self_flow_mio_eur": 12045.9
+  },
+  "p": {
+   "self_flow_mio_eur": 19871.5
+  },
+  "q": {
+   "self_flow_mio_eur": 57281.6
+  },
+  "r": {
+   "self_flow_mio_eur": 24827.7
+  },
+  "s": {
+   "self_flow_mio_eur": 11522.3
+  },
+  "t": {
+   "self_flow_mio_eur": 0.0
+  },
+  "u": {
+   "self_flow_mio_eur": 0.0
+  }
+ },
+ "links": [
+  {
+   "layer": "intermediate",
+   "from": "isic-a",
+   "to": "isic-c",
+   "money_mio_eur": 226765.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0553,
+    "share_of_seller_intermediate_sales": 0.6912
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-b",
+   "to": "isic-c",
+   "money_mio_eur": 158297.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0386,
+    "share_of_seller_intermediate_sales": 0.6683
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-b",
+   "to": "isic-d",
+   "money_mio_eur": 36067.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0987,
+    "share_of_seller_intermediate_sales": 0.1523
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-b",
+   "to": "isic-f",
+   "money_mio_eur": 14527.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0131,
+    "share_of_seller_intermediate_sales": 0.0613
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-a",
+   "money_mio_eur": 86890.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.3509,
+    "share_of_seller_intermediate_sales": 0.0259
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-b",
+   "money_mio_eur": 7858.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.2168,
+    "share_of_seller_intermediate_sales": 0.0023
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-d",
+   "money_mio_eur": 39470.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.108,
+    "share_of_seller_intermediate_sales": 0.0118
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-e",
+   "money_mio_eur": 26130.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1523,
+    "share_of_seller_intermediate_sales": 0.0078
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-f",
+   "money_mio_eur": 363382.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.3275,
+    "share_of_seller_intermediate_sales": 0.1083
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-g",
+   "money_mio_eur": 184998.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1501,
+    "share_of_seller_intermediate_sales": 0.0552
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-h",
+   "money_mio_eur": 116825.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.14,
+    "share_of_seller_intermediate_sales": 0.0348
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-i",
+   "money_mio_eur": 78720.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.3211,
+    "share_of_seller_intermediate_sales": 0.0235
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-j",
+   "money_mio_eur": 61717.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0863,
+    "share_of_seller_intermediate_sales": 0.0184
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-l",
+   "money_mio_eur": 36952.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0837,
+    "share_of_seller_intermediate_sales": 0.011
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-m",
+   "money_mio_eur": 112023.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1275,
+    "share_of_seller_intermediate_sales": 0.0334
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-n",
+   "money_mio_eur": 65572.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.137,
+    "share_of_seller_intermediate_sales": 0.0195
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-o",
+   "money_mio_eur": 35426.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1133,
+    "share_of_seller_intermediate_sales": 0.0106
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-p",
+   "money_mio_eur": 14460.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1085,
+    "share_of_seller_intermediate_sales": 0.0043
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-q",
+   "money_mio_eur": 117312.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.2561,
+    "share_of_seller_intermediate_sales": 0.035
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-r",
+   "money_mio_eur": 13015.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1085,
+    "share_of_seller_intermediate_sales": 0.0039
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-c",
+   "to": "isic-s",
+   "money_mio_eur": 15924.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1369,
+    "share_of_seller_intermediate_sales": 0.0047
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-d",
+   "to": "isic-b",
+   "money_mio_eur": 3049.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0841,
+    "share_of_seller_intermediate_sales": 0.0077
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-d",
+   "to": "isic-c",
+   "money_mio_eur": 89186.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0218,
+    "share_of_seller_intermediate_sales": 0.226
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-d",
+   "to": "isic-g",
+   "money_mio_eur": 27204.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0221,
+    "share_of_seller_intermediate_sales": 0.0689
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-e",
+   "to": "isic-c",
+   "money_mio_eur": 64912.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0158,
+    "share_of_seller_intermediate_sales": 0.3021
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-e",
+   "to": "isic-g",
+   "money_mio_eur": 11913.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0097,
+    "share_of_seller_intermediate_sales": 0.0554
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-e",
+   "to": "isic-l",
+   "money_mio_eur": 11357.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0257,
+    "share_of_seller_intermediate_sales": 0.0528
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-e",
+   "to": "isic-o",
+   "money_mio_eur": 18138.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.058,
+    "share_of_seller_intermediate_sales": 0.0844
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-f",
+   "to": "isic-c",
+   "money_mio_eur": 44482.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0109,
+    "share_of_seller_intermediate_sales": 0.0689
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-f",
+   "to": "isic-e",
+   "money_mio_eur": 10023.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0584,
+    "share_of_seller_intermediate_sales": 0.0155
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-f",
+   "to": "isic-l",
+   "money_mio_eur": 107094.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.2426,
+    "share_of_seller_intermediate_sales": 0.166
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-f",
+   "to": "isic-o",
+   "money_mio_eur": 27368.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0875,
+    "share_of_seller_intermediate_sales": 0.0424
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-f",
+   "to": "isic-p",
+   "money_mio_eur": 8007.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0601,
+    "share_of_seller_intermediate_sales": 0.0124
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-a",
+   "money_mio_eur": 37955.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1533,
+    "share_of_seller_intermediate_sales": 0.026
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-b",
+   "money_mio_eur": 3966.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1094,
+    "share_of_seller_intermediate_sales": 0.0027
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-c",
+   "money_mio_eur": 615373.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1501,
+    "share_of_seller_intermediate_sales": 0.4215
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-d",
+   "money_mio_eur": 19117.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0523,
+    "share_of_seller_intermediate_sales": 0.0131
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-e",
+   "money_mio_eur": 14962.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0872,
+    "share_of_seller_intermediate_sales": 0.0102
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-f",
+   "money_mio_eur": 117961.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1063,
+    "share_of_seller_intermediate_sales": 0.0808
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-h",
+   "money_mio_eur": 67707.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0812,
+    "share_of_seller_intermediate_sales": 0.0464
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-i",
+   "money_mio_eur": 38228.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1559,
+    "share_of_seller_intermediate_sales": 0.0262
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-j",
+   "money_mio_eur": 85698.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1198,
+    "share_of_seller_intermediate_sales": 0.0587
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-m",
+   "money_mio_eur": 61059.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0695,
+    "share_of_seller_intermediate_sales": 0.0418
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-n",
+   "money_mio_eur": 44826.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0937,
+    "share_of_seller_intermediate_sales": 0.0307
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-o",
+   "money_mio_eur": 16844.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0539,
+    "share_of_seller_intermediate_sales": 0.0115
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-p",
+   "money_mio_eur": 9515.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0714,
+    "share_of_seller_intermediate_sales": 0.0065
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-q",
+   "money_mio_eur": 74501.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1626,
+    "share_of_seller_intermediate_sales": 0.051
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-r",
+   "money_mio_eur": 9796.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0817,
+    "share_of_seller_intermediate_sales": 0.0067
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-g",
+   "to": "isic-s",
+   "money_mio_eur": 12914.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1111,
+    "share_of_seller_intermediate_sales": 0.0088
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-b",
+   "money_mio_eur": 4074.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1124,
+    "share_of_seller_intermediate_sales": 0.0039
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-c",
+   "money_mio_eur": 247981.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0605,
+    "share_of_seller_intermediate_sales": 0.2345
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-d",
+   "money_mio_eur": 22390.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0613,
+    "share_of_seller_intermediate_sales": 0.0212
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-g",
+   "money_mio_eur": 201319.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1633,
+    "share_of_seller_intermediate_sales": 0.1904
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-n",
+   "money_mio_eur": 28604.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0598,
+    "share_of_seller_intermediate_sales": 0.0271
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-o",
+   "money_mio_eur": 21014.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0672,
+    "share_of_seller_intermediate_sales": 0.0199
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-p",
+   "money_mio_eur": 11021.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0827,
+    "share_of_seller_intermediate_sales": 0.0104
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-h",
+   "to": "isic-s",
+   "money_mio_eur": 5889.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0506,
+    "share_of_seller_intermediate_sales": 0.0056
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-c",
+   "money_mio_eur": 11347.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0028,
+    "share_of_seller_intermediate_sales": 0.1147
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-f",
+   "money_mio_eur": 7536.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0068,
+    "share_of_seller_intermediate_sales": 0.0762
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-g",
+   "money_mio_eur": 10311.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0084,
+    "share_of_seller_intermediate_sales": 0.1042
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-h",
+   "money_mio_eur": 10521.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0126,
+    "share_of_seller_intermediate_sales": 0.1063
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-j",
+   "money_mio_eur": 5852.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0082,
+    "share_of_seller_intermediate_sales": 0.0591
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-m",
+   "money_mio_eur": 8242.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0094,
+    "share_of_seller_intermediate_sales": 0.0833
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-n",
+   "money_mio_eur": 11934.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0249,
+    "share_of_seller_intermediate_sales": 0.1206
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-i",
+   "to": "isic-q",
+   "money_mio_eur": 8212.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0179,
+    "share_of_seller_intermediate_sales": 0.083
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-c",
+   "money_mio_eur": 82240.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0201,
+    "share_of_seller_intermediate_sales": 0.1038
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-g",
+   "money_mio_eur": 73725.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0598,
+    "share_of_seller_intermediate_sales": 0.093
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-k",
+   "money_mio_eur": 51067.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0821,
+    "share_of_seller_intermediate_sales": 0.0644
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-m",
+   "money_mio_eur": 96992.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1104,
+    "share_of_seller_intermediate_sales": 0.1224
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-n",
+   "money_mio_eur": 37279.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0779,
+    "share_of_seller_intermediate_sales": 0.047
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-o",
+   "money_mio_eur": 30725.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0983,
+    "share_of_seller_intermediate_sales": 0.0388
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-p",
+   "money_mio_eur": 14250.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.107,
+    "share_of_seller_intermediate_sales": 0.018
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-r",
+   "money_mio_eur": 11541.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0962,
+    "share_of_seller_intermediate_sales": 0.0146
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-j",
+   "to": "isic-s",
+   "money_mio_eur": 9206.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0792,
+    "share_of_seller_intermediate_sales": 0.0116
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-c",
+   "money_mio_eur": 88516.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0216,
+    "share_of_seller_intermediate_sales": 0.0962
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-g",
+   "money_mio_eur": 65623.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0532,
+    "share_of_seller_intermediate_sales": 0.0713
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-l",
+   "money_mio_eur": 113078.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.2562,
+    "share_of_seller_intermediate_sales": 0.1229
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-n",
+   "money_mio_eur": 26142.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0546,
+    "share_of_seller_intermediate_sales": 0.0284
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-o",
+   "money_mio_eur": 24949.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0798,
+    "share_of_seller_intermediate_sales": 0.0271
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-r",
+   "money_mio_eur": 7414.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0618,
+    "share_of_seller_intermediate_sales": 0.0081
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-k",
+   "to": "isic-s",
+   "money_mio_eur": 8048.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0692,
+    "share_of_seller_intermediate_sales": 0.0087
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-c",
+   "money_mio_eur": 57666.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0141,
+    "share_of_seller_intermediate_sales": 0.1083
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-f",
+   "money_mio_eur": 35838.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0323,
+    "share_of_seller_intermediate_sales": 0.0673
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-g",
+   "money_mio_eur": 121977.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.099,
+    "share_of_seller_intermediate_sales": 0.2291
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-i",
+   "money_mio_eur": 28285.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1154,
+    "share_of_seller_intermediate_sales": 0.0531
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-j",
+   "money_mio_eur": 27998.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0391,
+    "share_of_seller_intermediate_sales": 0.0526
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-k",
+   "money_mio_eur": 29979.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0482,
+    "share_of_seller_intermediate_sales": 0.0563
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-m",
+   "money_mio_eur": 52879.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0602,
+    "share_of_seller_intermediate_sales": 0.0993
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-n",
+   "money_mio_eur": 24900.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.052,
+    "share_of_seller_intermediate_sales": 0.0468
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-o",
+   "money_mio_eur": 20478.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0655,
+    "share_of_seller_intermediate_sales": 0.0385
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-p",
+   "money_mio_eur": 8677.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0651,
+    "share_of_seller_intermediate_sales": 0.0163
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-q",
+   "money_mio_eur": 26037.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0568,
+    "share_of_seller_intermediate_sales": 0.0489
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-r",
+   "money_mio_eur": 7035.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0587,
+    "share_of_seller_intermediate_sales": 0.0132
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-l",
+   "to": "isic-s",
+   "money_mio_eur": 9563.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0822,
+    "share_of_seller_intermediate_sales": 0.018
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-b",
+   "money_mio_eur": 2979.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0822,
+    "share_of_seller_intermediate_sales": 0.0024
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-c",
+   "money_mio_eur": 238309.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0581,
+    "share_of_seller_intermediate_sales": 0.1901
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-e",
+   "money_mio_eur": 14342.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0836,
+    "share_of_seller_intermediate_sales": 0.0114
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-f",
+   "money_mio_eur": 83010.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0748,
+    "share_of_seller_intermediate_sales": 0.0662
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-g",
+   "money_mio_eur": 152205.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1235,
+    "share_of_seller_intermediate_sales": 0.1214
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-h",
+   "money_mio_eur": 46152.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0553,
+    "share_of_seller_intermediate_sales": 0.0368
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-i",
+   "money_mio_eur": 14639.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0597,
+    "share_of_seller_intermediate_sales": 0.0117
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-j",
+   "money_mio_eur": 85426.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1194,
+    "share_of_seller_intermediate_sales": 0.0681
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-k",
+   "money_mio_eur": 65730.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1057,
+    "share_of_seller_intermediate_sales": 0.0524
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-l",
+   "money_mio_eur": 47518.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1076,
+    "share_of_seller_intermediate_sales": 0.0379
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-n",
+   "money_mio_eur": 74500.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1557,
+    "share_of_seller_intermediate_sales": 0.0594
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-o",
+   "money_mio_eur": 29956.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0958,
+    "share_of_seller_intermediate_sales": 0.0239
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-p",
+   "money_mio_eur": 9696.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0728,
+    "share_of_seller_intermediate_sales": 0.0077
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-q",
+   "money_mio_eur": 26962.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0589,
+    "share_of_seller_intermediate_sales": 0.0215
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-r",
+   "money_mio_eur": 13221.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1103,
+    "share_of_seller_intermediate_sales": 0.0105
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-m",
+   "to": "isic-s",
+   "money_mio_eur": 12973.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1116,
+    "share_of_seller_intermediate_sales": 0.0103
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-b",
+   "money_mio_eur": 2491.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0687,
+    "share_of_seller_intermediate_sales": 0.0027
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-c",
+   "money_mio_eur": 167817.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0409,
+    "share_of_seller_intermediate_sales": 0.1796
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-e",
+   "money_mio_eur": 14868.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0867,
+    "share_of_seller_intermediate_sales": 0.0159
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-f",
+   "money_mio_eur": 66453.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0599,
+    "share_of_seller_intermediate_sales": 0.0711
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-g",
+   "money_mio_eur": 115909.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.094,
+    "share_of_seller_intermediate_sales": 0.124
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-h",
+   "money_mio_eur": 74960.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0899,
+    "share_of_seller_intermediate_sales": 0.0802
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-i",
+   "money_mio_eur": 16767.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0684,
+    "share_of_seller_intermediate_sales": 0.0179
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-j",
+   "money_mio_eur": 65935.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0922,
+    "share_of_seller_intermediate_sales": 0.0706
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-k",
+   "money_mio_eur": 36983.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0595,
+    "share_of_seller_intermediate_sales": 0.0396
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-l",
+   "money_mio_eur": 27355.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.062,
+    "share_of_seller_intermediate_sales": 0.0293
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-m",
+   "money_mio_eur": 84343.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.096,
+    "share_of_seller_intermediate_sales": 0.0903
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-o",
+   "money_mio_eur": 34856.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1115,
+    "share_of_seller_intermediate_sales": 0.0373
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-p",
+   "money_mio_eur": 15063.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1131,
+    "share_of_seller_intermediate_sales": 0.0161
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-q",
+   "money_mio_eur": 44072.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0962,
+    "share_of_seller_intermediate_sales": 0.0472
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-r",
+   "money_mio_eur": 11858.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0989,
+    "share_of_seller_intermediate_sales": 0.0127
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-n",
+   "to": "isic-s",
+   "money_mio_eur": 11204.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0963,
+    "share_of_seller_intermediate_sales": 0.012
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-o",
+   "to": "isic-c",
+   "money_mio_eur": 13995.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0034,
+    "share_of_seller_intermediate_sales": 0.1581
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-o",
+   "to": "isic-d",
+   "money_mio_eur": 12689.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0347,
+    "share_of_seller_intermediate_sales": 0.1433
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-o",
+   "to": "isic-f",
+   "money_mio_eur": 6368.7,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0057,
+    "share_of_seller_intermediate_sales": 0.0719
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-o",
+   "to": "isic-g",
+   "money_mio_eur": 4964.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.004,
+    "share_of_seller_intermediate_sales": 0.0561
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-o",
+   "to": "isic-m",
+   "money_mio_eur": 11129.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0127,
+    "share_of_seller_intermediate_sales": 0.1257
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-p",
+   "to": "isic-c",
+   "money_mio_eur": 7893.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0019,
+    "share_of_seller_intermediate_sales": 0.111
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-p",
+   "to": "isic-g",
+   "money_mio_eur": 3973.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0032,
+    "share_of_seller_intermediate_sales": 0.0559
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-p",
+   "to": "isic-j",
+   "money_mio_eur": 3658.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0051,
+    "share_of_seller_intermediate_sales": 0.0515
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-p",
+   "to": "isic-m",
+   "money_mio_eur": 7537.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0086,
+    "share_of_seller_intermediate_sales": 0.106
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-p",
+   "to": "isic-o",
+   "money_mio_eur": 7116.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0228,
+    "share_of_seller_intermediate_sales": 0.1001
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-p",
+   "to": "isic-q",
+   "money_mio_eur": 5077.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0111,
+    "share_of_seller_intermediate_sales": 0.0714
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-q",
+   "to": "isic-m",
+   "money_mio_eur": 4505.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0051,
+    "share_of_seller_intermediate_sales": 0.0508
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-q",
+   "to": "isic-o",
+   "money_mio_eur": 10764.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0344,
+    "share_of_seller_intermediate_sales": 0.1214
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-c",
+   "money_mio_eur": 4460.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0011,
+    "share_of_seller_intermediate_sales": 0.0684
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-g",
+   "money_mio_eur": 3565.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0029,
+    "share_of_seller_intermediate_sales": 0.0546
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-i",
+   "money_mio_eur": 5060.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0206,
+    "share_of_seller_intermediate_sales": 0.0776
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-j",
+   "money_mio_eur": 5986.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0084,
+    "share_of_seller_intermediate_sales": 0.0918
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-m",
+   "money_mio_eur": 3398.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0039,
+    "share_of_seller_intermediate_sales": 0.0521
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-n",
+   "money_mio_eur": 3373.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.007,
+    "share_of_seller_intermediate_sales": 0.0517
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-r",
+   "to": "isic-o",
+   "money_mio_eur": 4922.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0157,
+    "share_of_seller_intermediate_sales": 0.0754
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-s",
+   "to": "isic-c",
+   "money_mio_eur": 11234.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0027,
+    "share_of_seller_intermediate_sales": 0.1411
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-s",
+   "to": "isic-g",
+   "money_mio_eur": 8997.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0073,
+    "share_of_seller_intermediate_sales": 0.113
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-s",
+   "to": "isic-j",
+   "money_mio_eur": 5395.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0075,
+    "share_of_seller_intermediate_sales": 0.0677
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-s",
+   "to": "isic-m",
+   "money_mio_eur": 8827.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.01,
+    "share_of_seller_intermediate_sales": 0.1108
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-s",
+   "to": "isic-n",
+   "money_mio_eur": 4625.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0097,
+    "share_of_seller_intermediate_sales": 0.0581
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-s",
+   "to": "isic-q",
+   "money_mio_eur": 7157.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0156,
+    "share_of_seller_intermediate_sales": 0.0899
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-t",
+   "to": "isic-a",
+   "money_mio_eur": 16.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0001,
+    "share_of_seller_intermediate_sales": 0.2682
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-t",
+   "to": "isic-h",
+   "money_mio_eur": 7.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0,
+    "share_of_seller_intermediate_sales": 0.1279
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "intermediate",
+   "from": "isic-t",
+   "to": "isic-o",
+   "money_mio_eur": 31.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0001,
+    "share_of_seller_intermediate_sales": 0.5096
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-a",
+   "money_mio_eur": 55175.6,
+   "coeff": {
+    "share_of_buyer_output": 0.1203,
+    "share_of_total_compensation": 0.0083
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-b",
+   "money_mio_eur": 15273.2,
+   "coeff": {
+    "share_of_buyer_output": 0.222,
+    "share_of_total_compensation": 0.0023
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-c",
+   "money_mio_eur": 1091605.8,
+   "coeff": {
+    "share_of_buyer_output": 0.1802,
+    "share_of_total_compensation": 0.1651
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-d",
+   "money_mio_eur": 62758.4,
+   "coeff": {
+    "share_of_buyer_output": 0.1106,
+    "share_of_total_compensation": 0.0095
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-e",
+   "money_mio_eur": 71842.6,
+   "coeff": {
+    "share_of_buyer_output": 0.2299,
+    "share_of_total_compensation": 0.0109
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-f",
+   "money_mio_eur": 369447.6,
+   "coeff": {
+    "share_of_buyer_output": 0.2052,
+    "share_of_total_compensation": 0.0559
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-g",
+   "money_mio_eur": 757412.4,
+   "coeff": {
+    "share_of_buyer_output": 0.2886,
+    "share_of_total_compensation": 0.1145
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-h",
+   "money_mio_eur": 358569.2,
+   "coeff": {
+    "share_of_buyer_output": 0.2496,
+    "share_of_total_compensation": 0.0542
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-i",
+   "money_mio_eur": 154534.0,
+   "coeff": {
+    "share_of_buyer_output": 0.3326,
+    "share_of_total_compensation": 0.0234
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-j",
+   "money_mio_eur": 343956.7,
+   "coeff": {
+    "share_of_buyer_output": 0.249,
+    "share_of_total_compensation": 0.052
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-k",
+   "money_mio_eur": 279249.1,
+   "coeff": {
+    "share_of_buyer_output": 0.2293,
+    "share_of_total_compensation": 0.0422
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-m",
+   "money_mio_eur": 558608.0,
+   "coeff": {
+    "share_of_buyer_output": 0.3008,
+    "share_of_total_compensation": 0.0845
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-n",
+   "money_mio_eur": 367642.9,
+   "coeff": {
+    "share_of_buyer_output": 0.3393,
+    "share_of_total_compensation": 0.0556
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-o",
+   "money_mio_eur": 570214.9,
+   "coeff": {
+    "share_of_buyer_output": 0.5136,
+    "share_of_total_compensation": 0.0862
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-p",
+   "money_mio_eur": 498504.3,
+   "coeff": {
+    "share_of_buyer_output": 0.6687,
+    "share_of_total_compensation": 0.0754
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-q",
+   "money_mio_eur": 728273.7,
+   "coeff": {
+    "share_of_buyer_output": 0.4994,
+    "share_of_total_compensation": 0.1101
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-r",
+   "money_mio_eur": 83336.6,
+   "coeff": {
+    "share_of_buyer_output": 0.3202,
+    "share_of_total_compensation": 0.0126
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-s",
+   "money_mio_eur": 113073.4,
+   "coeff": {
+    "share_of_buyer_output": 0.372,
+    "share_of_total_compensation": 0.0171
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "labour",
+   "from": "unit-type-household",
+   "to": "isic-t",
+   "money_mio_eur": 40971.4,
+   "coeff": {
+    "share_of_buyer_output": 1.0,
+    "share_of_total_compensation": 0.0062
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-a",
+   "to": "unit-type-household",
+   "money_mio_eur": 130219.2,
+   "coeff": {
+    "share_of_institution_spend": 0.0215,
+    "share_of_seller_total_use": 0.2597
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-b",
+   "to": "unit-type-household",
+   "money_mio_eur": 13809.8,
+   "coeff": {
+    "share_of_institution_spend": 0.0023,
+    "share_of_seller_total_use": 0.0533
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-c",
+   "to": "unit-type-household",
+   "money_mio_eur": 1363168.5,
+   "coeff": {
+    "share_of_institution_spend": 0.2248,
+    "share_of_seller_total_use": 0.1955
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-d",
+   "to": "unit-type-household",
+   "money_mio_eur": 172605.9,
+   "coeff": {
+    "share_of_institution_spend": 0.0285,
+    "share_of_seller_total_use": 0.3014
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-e",
+   "to": "unit-type-household",
+   "money_mio_eur": 70340.3,
+   "coeff": {
+    "share_of_institution_spend": 0.0116,
+    "share_of_seller_total_use": 0.2226
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-g",
+   "to": "unit-type-household",
+   "money_mio_eur": 1035561.2,
+   "coeff": {
+    "share_of_institution_spend": 0.1708,
+    "share_of_seller_total_use": 0.3542
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-h",
+   "to": "unit-type-household",
+   "money_mio_eur": 182751.2,
+   "coeff": {
+    "share_of_institution_spend": 0.0301,
+    "share_of_seller_total_use": 0.1157
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-i",
+   "to": "unit-type-household",
+   "money_mio_eur": 361664.6,
+   "coeff": {
+    "share_of_institution_spend": 0.0597,
+    "share_of_seller_total_use": 0.7778
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-j",
+   "to": "unit-type-household",
+   "money_mio_eur": 206493.8,
+   "coeff": {
+    "share_of_institution_spend": 0.0341,
+    "share_of_seller_total_use": 0.137
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-k",
+   "to": "unit-type-household",
+   "money_mio_eur": 369143.3,
+   "coeff": {
+    "share_of_institution_spend": 0.0609,
+    "share_of_seller_total_use": 0.2629
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-l",
+   "to": "unit-type-household",
+   "money_mio_eur": 1305085.9,
+   "coeff": {
+    "share_of_institution_spend": 0.2153,
+    "share_of_seller_total_use": 0.686
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-n",
+   "to": "unit-type-household",
+   "money_mio_eur": 105023.1,
+   "coeff": {
+    "share_of_institution_spend": 0.0173,
+    "share_of_seller_total_use": 0.0901
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-p",
+   "to": "unit-type-household",
+   "money_mio_eur": 83074.4,
+   "coeff": {
+    "share_of_institution_spend": 0.0137,
+    "share_of_seller_total_use": 0.1112
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-q",
+   "to": "unit-type-household",
+   "money_mio_eur": 273749.1,
+   "coeff": {
+    "share_of_institution_spend": 0.0452,
+    "share_of_seller_total_use": 0.1875
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-r",
+   "to": "unit-type-household",
+   "money_mio_eur": 91302.4,
+   "coeff": {
+    "share_of_institution_spend": 0.0151,
+    "share_of_seller_total_use": 0.3459
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-s",
+   "to": "unit-type-household",
+   "money_mio_eur": 133852.0,
+   "coeff": {
+    "share_of_institution_spend": 0.0221,
+    "share_of_seller_total_use": 0.4427
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-t",
+   "to": "unit-type-household",
+   "money_mio_eur": 39013.0,
+   "coeff": {
+    "share_of_institution_spend": 0.0064,
+    "share_of_seller_total_use": 0.9521
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-e",
+   "to": "unit-type-government",
+   "money_mio_eur": 20740.5,
+   "coeff": {
+    "share_of_institution_spend": 0.0068,
+    "share_of_seller_total_use": 0.0656
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-h",
+   "to": "unit-type-government",
+   "money_mio_eur": 83764.8,
+   "coeff": {
+    "share_of_institution_spend": 0.0276,
+    "share_of_seller_total_use": 0.0531
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-o",
+   "to": "unit-type-government",
+   "money_mio_eur": 986746.5,
+   "coeff": {
+    "share_of_institution_spend": 0.3252,
+    "share_of_seller_total_use": 0.8885
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-p",
+   "to": "unit-type-government",
+   "money_mio_eur": 567266.1,
+   "coeff": {
+    "share_of_institution_spend": 0.1869,
+    "share_of_seller_total_use": 0.7596
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-q",
+   "to": "unit-type-government",
+   "money_mio_eur": 1032992.9,
+   "coeff": {
+    "share_of_institution_spend": 0.3404,
+    "share_of_seller_total_use": 0.7075
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-r",
+   "to": "unit-type-government",
+   "money_mio_eur": 73695.9,
+   "coeff": {
+    "share_of_institution_spend": 0.0243,
+    "share_of_seller_total_use": 0.2792
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-p",
+   "to": "unit-type-nonprofit",
+   "money_mio_eur": 24689.0,
+   "coeff": {
+    "share_of_institution_spend": 0.1339,
+    "share_of_seller_total_use": 0.0331
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-q",
+   "to": "unit-type-nonprofit",
+   "money_mio_eur": 63194.4,
+   "coeff": {
+    "share_of_institution_spend": 0.3428,
+    "share_of_seller_total_use": 0.0433
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-r",
+   "to": "unit-type-nonprofit",
+   "money_mio_eur": 16527.0,
+   "coeff": {
+    "share_of_institution_spend": 0.0897,
+    "share_of_seller_total_use": 0.0626
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "consumption",
+   "from": "isic-s",
+   "to": "unit-type-nonprofit",
+   "money_mio_eur": 72542.3,
+   "coeff": {
+    "share_of_institution_spend": 0.3935,
+    "share_of_seller_total_use": 0.2399
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "export",
+   "from": "isic-a",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 28502.9,
+   "coeff": {
+    "share_of_total_exports": 0.0111,
+    "share_of_seller_total_use": 0.0568
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "export",
+   "from": "isic-c",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 1428386.2,
+   "coeff": {
+    "share_of_total_exports": 0.5547,
+    "share_of_seller_total_use": 0.2049
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "export",
+   "from": "isic-g",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 195368.6,
+   "coeff": {
+    "share_of_total_exports": 0.0759,
+    "share_of_seller_total_use": 0.0668
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "export",
+   "from": "isic-h",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 242880.2,
+   "coeff": {
+    "share_of_total_exports": 0.0943,
+    "share_of_seller_total_use": 0.1538
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "export",
+   "from": "isic-j",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 206504.1,
+   "coeff": {
+    "share_of_total_exports": 0.0802,
+    "share_of_seller_total_use": 0.137
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "export",
+   "from": "isic-k",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 110093.0,
+   "coeff": {
+    "share_of_total_exports": 0.0428,
+    "share_of_seller_total_use": 0.0784
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "export",
+   "from": "isic-m",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 210448.8,
+   "coeff": {
+    "share_of_total_exports": 0.0817,
+    "share_of_seller_total_use": 0.1073
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "export",
+   "from": "isic-n",
+   "to": "unit-type-rest-of-world",
+   "money_mio_eur": 103837.5,
+   "coeff": {
+    "share_of_total_exports": 0.0403,
+    "share_of_seller_total_use": 0.0891
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-a",
+   "money_mio_eur": 18146.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0733
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-b",
+   "money_mio_eur": 3729.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1029
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-c",
+   "money_mio_eur": 667563.9,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1629
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-d",
+   "money_mio_eur": 45271.3,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1239
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-e",
+   "money_mio_eur": 10263.5,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0598
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-f",
+   "money_mio_eur": 69923.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.063
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-g",
+   "money_mio_eur": 108925.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0884
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-h",
+   "money_mio_eur": 89950.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1078
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-i",
+   "money_mio_eur": 14483.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0591
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-j",
+   "money_mio_eur": 123306.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1724
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-k",
+   "money_mio_eur": 73600.6,
+   "coeff": {
+    "share_of_buyer_inputs": 0.1184
+   },
+   "strength": "medium"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-m",
+   "money_mio_eur": 84407.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0961
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-n",
+   "money_mio_eur": 43770.4,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0915
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-o",
+   "money_mio_eur": 19707.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.063
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-p",
+   "money_mio_eur": 6805.1,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0511
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-q",
+   "money_mio_eur": 41458.8,
+   "coeff": {
+    "share_of_buyer_inputs": 0.0905
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-r",
+   "money_mio_eur": 10075.2,
+   "coeff": {
+    "share_of_buyer_inputs": 0.084
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "import",
+   "from": "unit-type-rest-of-world",
+   "to": "isic-s",
+   "money_mio_eur": 9068.0,
+   "coeff": {
+    "share_of_buyer_inputs": 0.078
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "nature",
+   "from": "nature-environment",
+   "to": "isic-a",
+   "material_kt": 1480334.3,
+   "material": "biomass (domestic extraction)",
+   "coeff": {
+    "share_of_total_extraction": 0.2735
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "nature",
+   "from": "nature-environment",
+   "to": "isic-b",
+   "material_kt": 3931713.6,
+   "material": "metal ores + non-metallic minerals + fossil energy materials (domestic extraction)",
+   "coeff": {
+    "share_of_total_extraction": 0.7265
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "energy",
+   "from": "isic-d",
+   "to": "unit-type-household",
+   "energy_tj": 10123918.3,
+   "energy_user_group": "households",
+   "coeff": {
+    "share_of_final_energy_use": 0.2681
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "energy",
+   "from": "isic-d",
+   "to": "isic-h",
+   "energy_tj": 11745015.4,
+   "energy_user_group": "transport sector (all users of transport fuels as classified by the energy balance)",
+   "coeff": {
+    "share_of_final_energy_use": 0.311
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "energy",
+   "from": "isic-d",
+   "to": "isic-c",
+   "energy_tj": 8913651.3,
+   "energy_user_group": "industry minus mining and construction (manufacturing incl. unspecified industry)",
+   "coeff": {
+    "share_of_final_energy_use": 0.2361
+   },
+   "strength": "high"
+  },
+  {
+   "layer": "energy",
+   "from": "isic-d",
+   "to": "isic-a",
+   "energy_tj": 1142997.4,
+   "energy_user_group": "agriculture and forestry",
+   "coeff": {
+    "share_of_final_energy_use": 0.0303
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "energy",
+   "from": "isic-d",
+   "to": "isic-f",
+   "energy_tj": 433544.2,
+   "energy_user_group": "construction",
+   "coeff": {
+    "share_of_final_energy_use": 0.0115
+   },
+   "strength": "low"
+  },
+  {
+   "layer": "energy",
+   "from": "isic-d",
+   "to": "isic-b",
+   "energy_tj": 152966.6,
+   "energy_user_group": "mining and quarrying",
+   "coeff": {
+    "share_of_final_energy_use": 0.0041
+   },
+   "strength": "low"
+  }
+ ]
+}

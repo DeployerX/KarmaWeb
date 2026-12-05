@@ -1,0 +1,56 @@
+isco08,label,year,unit,thousand_persons
+TOTAL,Total,2024,THS_PER,207172.7
+OC1,Managers,2024,THS_PER,10987.5
+OC11,"Chief executives, senior officials and legislators",2024,THS_PER,1774.8
+OC12,Administrative and commercial managers,2024,THS_PER,2930.7
+OC13,Production and specialised services managers,2024,THS_PER,3679.9
+OC14,"Hospitality, retail and other services managers",2024,THS_PER,2562.0
+OC2,Professionals,2024,THS_PER,47188.9
+OC21,Science and engineering professionals,2024,THS_PER,7766.0
+OC22,Health professionals,2024,THS_PER,6450.0
+OC23,Teaching professionals,2024,THS_PER,11191.7
+OC24,Business and administration professionals,2024,THS_PER,9943.0
+OC25,Information and communications technology professionals,2024,THS_PER,5313.4
+OC26,"Legal, social and cultural professionals",2024,THS_PER,6416.9
+OC3,Technicians and associate professionals,2024,THS_PER,33052.4
+OC31,Science and engineering associate professionals,2024,THS_PER,7126.7
+OC32,Health associate professionals,2024,THS_PER,6365.2
+OC33,Business and administration associate professionals,2024,THS_PER,13658.3
+OC34,"Legal, social, cultural and related associate professionals",2024,THS_PER,3806.3
+OC35,Information and communications technicians,2024,THS_PER,2086.3
+OC4,Clerical support workers,2024,THS_PER,19840.3
+OC41,General and keyboard clerks,2024,THS_PER,8318.5
+OC42,Customer services clerks,2024,THS_PER,3639.7
+OC43,Numerical and material recording clerks,2024,THS_PER,6240.0
+OC44,Other clerical support workers,2024,THS_PER,1626.4
+OC5,Service and sales workers,2024,THS_PER,33094.1
+OC51,Personal service workers,2024,THS_PER,9241.3
+OC52,Sales workers,2024,THS_PER,13807.8
+OC53,Personal care workers,2024,THS_PER,6826.3
+OC54,Protective services workers,2024,THS_PER,3218.4
+OC6,"Skilled agricultural, forestry and fishery workers",2024,THS_PER,5427.5
+OC61,Market-oriented skilled agricultural workers,2024,THS_PER,5144.7
+OC62,"Market-oriented skilled forestry, fishery and hunting workers",2024,THS_PER,268.8
+OC63,"Subsistence farmers, fishers, hunters and gatherers",2024,THS_PER,13.3
+OC7,Craft and related trades workers,2024,THS_PER,23226.4
+OC71,"Building and related trades workers, excluding electricians",2024,THS_PER,7752.7
+OC72,"Metal, machinery and related trades workers",2024,THS_PER,7498.5
+OC73,Handicraft and printing workers,2024,THS_PER,944.7
+OC74,Electrical and electronic trades workers,2024,THS_PER,3160.0
+OC75,"Food processing, wood working, garment and other craft and related trades workers",2024,THS_PER,3838.1
+OC8,Plant and machine operators and assemblers,2024,THS_PER,15034.7
+OC81,Stationary plant and machine operators,2024,THS_PER,4718.0
+OC82,Assemblers,2024,THS_PER,1650.1
+OC83,Drivers and mobile plant operators,2024,THS_PER,8660.1
+OC9,Elementary occupations,2024,THS_PER,17097.8
+OC91,Cleaners and helpers,2024,THS_PER,6626.7
+OC92,"Agricultural, forestry and fishery labourers",2024,THS_PER,1502.5
+OC93,"Labourers in mining, construction, manufacturing and transport",2024,THS_PER,5325.7
+OC94,Food preparation assistants,2024,THS_PER,1586.6
+OC95,Street and related sales and service workers,2024,THS_PER,111.9
+OC96,Refuse workers and other elementary workers,2024,THS_PER,1935.3
+OC0,Armed forces occupations,2024,THS_PER,1225.3
+OC01,Commissioned armed forces officers,2024,THS_PER,267.0
+OC02,Non-commissioned armed forces officers,2024,THS_PER,358.9
+OC03,"Armed forces occupations, other ranks",2024,THS_PER,587.1
+NRP,No response,2024,THS_PER,997.8

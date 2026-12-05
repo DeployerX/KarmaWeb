@@ -1,0 +1,134 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-household-eu-reference-person-60-plus
+name: Household with reference person 60 or over, EU
+kind: unit
+unit_type: household
+parent: unit-type-household
+industries:
+- isic-t
+segment:
+  country: EU
+  location: any
+  life_stage: retiree
+  proxy_note: Eurostat HBS groups households by the age of the reference person, not by life stage. The label is
+    a proxy. EU27 aggregate.
+description: 'Households whose reference person is 60 or over: mostly retired. Housing and health take larger shares
+  and transport and education smaller ones.'
+spending_links:
+- category: CP01 Food and non-alcoholic beverages
+  share: 176.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-a
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP02 Alcoholic beverages, tobacco and narcotics
+  share: 22.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP03 Clothing and footwear
+  share: 28.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP04 Housing, water, electricity, gas and other fuels
+  share: 375.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-l
+  - isic-d
+  - isic-e
+  - isic-f
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP05 Furnishings, household equipment and routine household maintenance
+  share: 49.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-c
+  - isic-g
+  - isic-s
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP06 Health
+  share: 50.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-q
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP07 Transport
+  share: 84.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-h
+  - isic-g
+  - isic-c
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP08 Communications
+  share: 29.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-j
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP09 Recreation and culture
+  share: 60.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-r
+  - isic-g
+  - isic-c
+  - isic-j
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP10 Education
+  share: 2.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-p
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP11 Restaurants and hotels
+  share: 36.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-i
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+- category: CP12 Miscellaneous goods and services
+  share: 89.0
+  unit: per mille of consumption expenditure, EU27, 2020, reference person 60+
+  serves:
+  - isic-k
+  - isic-s
+  - isic-m
+  - isic-c
+  mapping: approximate
+  source: eurostat-hbs-str-t22x
+  note: Eurostat flags these estimates as 'e' (estimated); shares may not sum to exactly 1000 because of rounding.
+sources:
+- eurostat-hbs-str-t22x

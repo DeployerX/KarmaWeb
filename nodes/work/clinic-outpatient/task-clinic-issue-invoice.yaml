@@ -1,0 +1,47 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-issue-invoice
+name: Issue the invoice
+kind: task
+parent: wf-clinic-bill-visit
+work_mode: paid
+description: Prepare and send the bill to the patient or payer.
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.a.1
+score_inputs:
+  proxy_occupation: 43-3021.00
+  reach:
+    measure: employed_share_pct
+    value: 3.01
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 4311 Accounting and bookkeeping clerks, in group 43 Numerical and material recording clerks
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: Generated directly from the coded items.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-pay-clinic-bill
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: qualitative
+    note: A claim for payment; the amount is set by the clinic's price list.
+  strength: unrated
+  artifact: invoice
+inputs_from:
+- id: task-clinic-code-visit-for-billing
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: billable items
+sources:
+- onet-31-0

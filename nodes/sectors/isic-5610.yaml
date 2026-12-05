@@ -1,0 +1,25 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-5610
+name: Restaurants and mobile food service activities
+kind: industry
+level: class
+parent: isic-56
+description: Providing food service to customers who eat on the premises, take away or are served from mobile units.
+codes:
+  isic: '5610'
+  nic: '5610'
+  nic_subclass:
+  - '56101'
+  - '56102'
+  - '56103'
+  - '56104'
+  naics:
+  - '722511'
+  - '722513'
+sources:
+- isic-rev4
+- nic-2008
+- naics-2022
+notes: NIC 56101 Restaurants without bars; 56102 Cafeterias, fast-food restaurants and food preparation in market
+  stalls; 56103 Ice cream mobile vendors, mobile food carts; 56104 Restaurant and bar activities connected to transportation.
+  NAICS 2022 722511 Full-Service Restaurants, 722513 Limited-Service Restaurants.

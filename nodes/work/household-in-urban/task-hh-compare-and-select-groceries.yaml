@@ -1,0 +1,70 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-compare-and-select-groceries
+name: Compare and choose groceries
+kind: task
+parent: wf-hh-buy-groceries
+work_mode: unpaid
+description: Look at prices and options and decide what to buy.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.e.6
+  icatus:
+  - '371'
+score_inputs:
+  proxy_occupation: 13-1023.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Price comparison and list-building are tasks software already does well.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-store-food
+  flows:
+  - type: goods_materials
+    basis: qualitative
+    note: Food and household supplies.
+  strength: unrated
+  artifact: groceries
+- id: unit-type-business
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: proxy
+    measure:
+      name: food_share_of_mpce
+      value: 39.17
+      unit: '% of monthly per capita consumption expenditure'
+      geo: IN-urban
+      year: 2023
+    note: Household spending on food is the size of this flow.
+  strength: unrated
+  artifact: purchase from a shop or online store
+inputs_from:
+- id: task-hh-plan-meals
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: shopping list
+- id: task-hh-track-household-budget
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: budget limit
+sources:
+- onet-31-0
+- icatus-2016

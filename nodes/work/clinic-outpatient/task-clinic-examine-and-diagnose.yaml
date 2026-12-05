@@ -1,0 +1,71 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-examine-and-diagnose
+name: Examine and diagnose
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Examine the patient, weigh test results and reach a working diagnosis.
+classification:
+  onet_dwa:
+  - 4.A.2.a.4.f.3
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Decision support can help; the physical examination and the responsibility remain human.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-explain-results-and-plan
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+    note: The patient relies on the clinician's judgement.
+  strength: unrated
+  artifact: diagnosis and plan
+- id: task-clinic-prescribe-treatment
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: diagnosis
+- id: task-clinic-refer-patient
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: diagnosis
+- id: task-clinic-document-visit
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: findings
+inputs_from:
+- id: task-clinic-take-history
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: history
+- id: task-clinic-order-diagnostic-test
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: test results
+sources:
+- onet-31-0

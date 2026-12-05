@@ -1,0 +1,122 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-type-government
+name: Government
+kind: unit_type
+unit_type: government
+sna:
+- S13
+parent: economy
+description: 'General government: administration, public services, regulation and redistribution.'
+depends_on:
+- id: isic-e
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 20740.5
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_institution_spend: 0.0068
+    share_of_seller_total_use: 0.0656
+  source: eurostat-naio-cp1700
+- id: isic-h
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 83764.8
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: low
+  coefficients:
+    share_of_institution_spend: 0.0276
+    share_of_seller_total_use: 0.0531
+  source: eurostat-naio-cp1700
+- id: isic-o
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 986746.5
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.3252
+    share_of_seller_total_use: 0.8885
+  source: eurostat-naio-cp1700
+- id: isic-p
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 567266.1
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.1869
+    share_of_seller_total_use: 0.7596
+  source: eurostat-naio-cp1700
+- id: isic-q
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 1032992.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.3404
+    share_of_seller_total_use: 0.7075
+  source: eurostat-naio-cp1700
+- id: isic-r
+  layer: consumption
+  flows:
+  - type: money
+    basis: measured
+    measure:
+      name: money_flow
+      value: 73695.9
+      unit: MIO EUR
+      geo: EU27
+      year: 2020
+    note: Total use at basic prices, product by product, summed to ISIC sections.
+  strength: high
+  coefficients:
+    share_of_institution_spend: 0.0243
+    share_of_seller_total_use: 0.2792
+  source: eurostat-naio-cp1700
+inputs_from:
+- id: task-hh-dispose-of-waste
+  flows:
+  - type: goods_materials
+    basis: qualitative
+    note: Household waste.
+  strength: unrated
+  artifact: waste handed to the municipal collection service
+sources:
+- sna-2008

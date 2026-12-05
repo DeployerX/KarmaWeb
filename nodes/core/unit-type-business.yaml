@@ -1,0 +1,57 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-type-business
+name: Businesses
+kind: unit_type
+unit_type: business
+sna:
+- S11
+- S12
+parent: economy
+description: Non-financial and financial corporations, and unincorporated enterprises that produce goods and services
+  for sale.
+inputs_from:
+- id: task-clinic-refer-patient
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+  strength: unrated
+  artifact: referral letter to another provider
+- id: task-clinic-order-supplies
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: qualitative
+    note: Payment due for goods.
+  - type: goods_materials
+    basis: qualitative
+    note: Medical consumables delivered to the clinic.
+  strength: unrated
+  artifact: purchase order to a supplier
+- id: task-hh-compare-and-select-groceries
+  flows:
+  - type: information
+    basis: qualitative
+  - type: money
+    basis: proxy
+    measure:
+      name: food_share_of_mpce
+      value: 39.17
+      unit: '% of monthly per capita consumption expenditure'
+      geo: IN-urban
+      year: 2023
+    note: Household spending on food is the size of this flow.
+  strength: unrated
+  artifact: purchase from a shop or online store
+- id: task-hh-pay-bill-digital
+  flows:
+  - type: money
+    basis: qualitative
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: payment to a utility or other biller
+sources:
+- sna-2008

@@ -1,0 +1,148 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-household-in-rural
+name: Rural household, India
+kind: unit
+unit_type: household
+parent: unit-type-household
+industries:
+- isic-t
+segment:
+  country: IN
+  location: rural
+  life_stage: any
+  proxy_note: Rural as defined by HCES and TUS; village size and region are not split.
+description: A household in rural India as measured by the national consumption and time-use surveys. Food is a
+  larger share of spending than in urban households.
+spending_links:
+- category: food total
+  share: 46.38
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-a
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: beverages, refreshments, processed food (includes purchased cooked meals)
+  share: 9.62
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-c
+  - isic-i
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+  subtotal_of: food total
+- category: pan, tobacco & intoxicants
+  share: 3.79
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: fuel and light
+  share: 6.66
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-d
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: education
+  share: 3.3
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-p
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: medical
+  share: 7.13
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-q
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: conveyance
+  share: 7.55
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-h
+  - isic-g
+  - isic-c
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: consumer services excluding conveyance
+  share: 5.08
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-s
+  - isic-j
+  - isic-n
+  - isic-r
+  - isic-k
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: misc. goods, entertainment
+  share: 6.21
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  - isic-r
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: rent
+  share: 0.78
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-l
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: taxes and cesses
+  share: 0.13
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - unit-type-government
+  mapping: approximate
+  source: mospi-hces-2022-23
+  note: A payment to government, not a purchase from an industry.
+- category: clothing, bedding & footwear
+  share: 6.1
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: durable goods
+  share: 6.89
+  unit: '% of monthly per capita consumption expenditure, rural India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+metrics:
+  unpaid_domestic_minutes_per_person_per_day:
+    value: 131
+    unit: minutes per day, persons aged 6+, rural India
+    geo: IN-rural
+    year: 2024
+    source: mospi-tus-2024
+  unpaid_caregiving_minutes_per_person_per_day:
+    value: 30
+    unit: minutes per day, persons aged 6+, rural India
+    geo: IN-rural
+    year: 2024
+    source: mospi-tus-2024
+  monthly_per_capita_consumption_expenditure:
+    value: 3773
+    unit: INR per person per month (MPCE)
+    geo: IN-rural
+    year: 2023
+    source: mospi-hces-2022-23
+sources:
+- mospi-hces-2022-23
+- mospi-tus-2024

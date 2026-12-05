@@ -1,0 +1,47 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-prescribe-treatment
+name: Prescribe treatment
+kind: task
+parent: wf-clinic-prescribe-and-refer
+work_mode: paid
+description: Choose and issue a medicine or other treatment.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.f.3
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Interaction and dosage checks can be automated; the decision and accountability stay human.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-give-medication-as-prescribed
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+    note: The household follows the prescription on the clinician's authority.
+  strength: unrated
+  artifact: prescription and instructions
+inputs_from:
+- id: task-clinic-examine-and-diagnose
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: diagnosis
+sources:
+- onet-31-0

@@ -1,0 +1,48 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-plan-meals
+name: Plan the meals
+kind: task
+parent: wf-hh-prepare-daily-meals
+work_mode: unpaid
+description: Decide what to cook, using what is at home and the budget.
+classification:
+  onet_dwa:
+  - 4.A.2.b.2.d.2
+  icatus:
+  - '319'
+score_inputs:
+  proxy_occupation: 35-2014.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Planning from stock, budget and preferences is a good fit for assistants.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-compare-and-select-groceries
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: shopping list
+inputs_from:
+- id: task-hh-serve-and-clean-up
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: what was eaten and what is left
+sources:
+- onet-31-0
+- icatus-2016
