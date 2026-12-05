@@ -4,6 +4,8 @@ KarmaWeb is a web of every action in the world. The goal is to list each distinc
 
 Public name: KarmaWeb. Repository: `DeployerX/KarmaWeb`. Maintained by Deployer X.
 
+Live map: [deployerx.com/karmaweb](https://deployerx.com/karmaweb). The map reads [karmaweb.json](https://raw.githubusercontent.com/DeployerX/KarmaWeb/data/karmaweb.json). Fields are listed in `docs/data-api.md`.
+
 This is an early draft. It holds the design, a schema, a validator, a scoring script and a small seed: one outpatient clinic and one urban Indian household broken down to tasks, plus a layer of the 21 industry sections and five more household segments. It does not cover the economy. Anything it does not know is marked as a gap, not filled in.
 
 ## Why work, and not money
@@ -45,7 +47,7 @@ schema/       JSON Schema for every node
 sources/      source list with titles, publishers and links
 vocab/        the O*NET and ICATUS entries the nodes use
 data/         raw and extracted public statistics the numbers come from
-scripts/      seed, build, validate and score scripts (MIT)
+scripts/      seed, build, validate, score and export scripts (MIT)
 output/       generated scores and bundles
 scoring.md    scoring method
 website-plan.md   plan for an interactive map (not built)
@@ -57,7 +59,10 @@ website-plan.md   plan for an interactive map (not built)
 pip install -r requirements.txt
 python3 scripts/validate.py   # checks schema, links, lifecycle pointers, sources, codes, sums
 python3 scripts/score.py      # writes output/task_scores.csv and output/bundles.md
+python3 scripts/export.py     # validates, scores, and writes karmaweb.json
 ```
+
+`scripts/export.py` needs network access to read pull requests. The JSON it writes is published by `.github/workflows/publish-data.yml` and is not stored on `main`.
 
 The data under `nodes/` was generated once by `scripts/seed*.py` from the files in `data/`; after that the YAML is the source of truth and is edited directly. `scripts/build_matrix.py` and `scripts/extract_onet.py` rebuild `data/` from the public sources and need network access.
 
