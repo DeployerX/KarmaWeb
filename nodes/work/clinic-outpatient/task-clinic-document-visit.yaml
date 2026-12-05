@@ -1,0 +1,51 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-document-visit
+name: Document the visit
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: 'Write the visit note directly in the record: findings, diagnosis and plan.'
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.k.4
+  - 4.A.3.b.6.f.1
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Drafting can be automated from the consultation; the clinician reviews and signs.
+lifecycle:
+  stage: active
+  note: The merged form of paper note writing and re-typing.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-code-visit-for-billing
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: visit note
+inputs_from:
+- id: task-clinic-examine-and-diagnose
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: findings
+- id: task-clinic-draft-note-from-audio
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: draft visit note
+sources:
+- onet-31-0

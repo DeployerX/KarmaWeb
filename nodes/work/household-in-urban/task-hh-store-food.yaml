@@ -1,0 +1,49 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-store-food
+name: Store and organise the food
+kind: task
+parent: wf-hh-buy-groceries
+work_mode: unpaid
+description: Put groceries away, keep track of stock and use what spoils first.
+classification:
+  onet_dwa:
+  - 4.A.4.c.3.a.1
+  icatus:
+  - '314'
+score_inputs:
+  proxy_occupation: 35-2014.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 1
+    basis: editorial
+    rationale: Physical handling at home.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-cook-meals
+  flows:
+  - type: goods_materials
+    basis: qualitative
+  strength: unrated
+  artifact: ingredients
+inputs_from:
+- id: task-hh-compare-and-select-groceries
+  flows:
+  - type: goods_materials
+    basis: qualitative
+    note: Food and household supplies.
+  strength: unrated
+  artifact: groceries
+sources:
+- onet-31-0
+- icatus-2016

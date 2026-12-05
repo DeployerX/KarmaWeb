@@ -1,0 +1,52 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-give-medication-as-prescribed
+name: Give medication as prescribed
+kind: task
+parent: wf-hh-care-for-sick-member
+work_mode: unpaid
+description: Give the right medicine at the right times and watch for effects.
+classification:
+  onet_dwa:
+  - 4.A.4.a.5.c.2
+  icatus:
+  - '412'
+  - '422'
+score_inputs:
+  proxy_occupation: 31-1122.00
+  reach:
+    measure: participation_rate_pct
+    value: 24.5
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 4 (unpaid caregiving services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Reminders and dispensers help; giving the medicine to a person is physical.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-notice-symptoms
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: how the patient is recovering
+inputs_from:
+- id: task-clinic-prescribe-treatment
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+    note: The household follows the prescription on the clinician's authority.
+  strength: unrated
+  artifact: prescription and instructions
+sources:
+- onet-31-0
+- icatus-2016

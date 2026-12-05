@@ -1,0 +1,55 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-serve-and-clean-up
+name: Serve the meal and clean up
+kind: task
+parent: wf-hh-prepare-daily-meals
+work_mode: unpaid
+description: Serve the food, then wash up and tidy.
+classification:
+  onet_dwa:
+  - 4.A.3.a.1.o.2
+  - 4.A.3.a.1.c.2
+  icatus:
+  - '312'
+  - '313'
+score_inputs:
+  proxy_occupation: 35-2014.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 1
+    basis: editorial
+    rationale: Physical and in the home; little to automate beyond dishwashers.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-plan-meals
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: what was eaten and what is left
+inputs_from:
+- id: task-hh-cook-meals
+  flows:
+  - type: goods_materials
+    basis: qualitative
+    note: Food for the household.
+  - type: time_labour
+    basis: qualitative
+    paid: false
+    note: Unpaid household labour.
+  strength: unrated
+  artifact: cooked meal
+sources:
+- onet-31-0
+- icatus-2016

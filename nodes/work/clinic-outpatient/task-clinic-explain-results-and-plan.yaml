@@ -1,0 +1,40 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-explain-results-and-plan
+name: Explain results and the plan
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Tell the patient and family what was found and what happens next.
+classification:
+  onet_dwa:
+  - 4.A.4.a.1.e.5
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Drafts and translations can help; trust and tailoring to the person are the point of the task.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+inputs_from:
+- id: task-clinic-examine-and-diagnose
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+    note: The patient relies on the clinician's judgement.
+  strength: unrated
+  artifact: diagnosis and plan
+sources:
+- onet-31-0

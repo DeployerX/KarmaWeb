@@ -1,0 +1,51 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-take-history
+name: Take the patient's history
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Ask about symptoms, history and current medicines.
+classification:
+  onet_dwa:
+  - 4.A.1.a.1.l.2
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Structured pre-visit questionnaires can collect most of it; judgement on what to ask next stays with
+      the clinician.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-order-diagnostic-test
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: history and suspected causes
+- id: task-clinic-examine-and-diagnose
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: history
+inputs_from:
+- id: task-clinic-record-vitals
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: vital signs
+sources:
+- onet-31-0

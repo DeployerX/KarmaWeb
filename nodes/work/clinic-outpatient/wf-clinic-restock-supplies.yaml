@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-clinic-restock-supplies
+name: Restock supplies
+kind: workflow
+parent: fn-clinic-supplies
+work_mode: paid
+description: Count consumables and order what is low.

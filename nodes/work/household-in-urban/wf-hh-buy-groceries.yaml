@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-hh-buy-groceries
+name: Buy groceries
+kind: workflow
+parent: fn-hh-food-and-meals
+work_mode: unpaid
+description: Decide what to buy, buy it and store it.

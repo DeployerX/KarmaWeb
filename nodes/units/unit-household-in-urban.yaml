@@ -1,0 +1,168 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: unit-household-in-urban
+name: Urban household, India
+kind: unit
+unit_type: household
+parent: unit-type-household
+industries:
+- isic-t
+segment:
+  country: IN
+  location: urban
+  life_stage: any
+  proxy_note: Urban as defined by the Household Consumption Expenditure Survey and Time Use Survey (metro and town
+    are not split in the factsheets). Life stage, household size and culture/region are not split here.
+description: A family or individual living in an urban area of India, as measured by the national consumption and
+  time-use surveys. The household both buys from businesses and does a large amount of unpaid work for its own members.
+spending_links:
+- category: food total
+  share: 39.17
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-a
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: beverages, refreshments, processed food (includes purchased cooked meals)
+  share: 10.64
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-c
+  - isic-i
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+  subtotal_of: food total
+- category: pan, tobacco & intoxicants
+  share: 2.43
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: fuel and light
+  share: 6.26
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-d
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: education
+  share: 5.78
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-p
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: medical
+  share: 5.91
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-q
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: conveyance
+  share: 8.59
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-h
+  - isic-g
+  - isic-c
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: consumer services excluding conveyance
+  share: 5.92
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-s
+  - isic-j
+  - isic-n
+  - isic-r
+  - isic-k
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: misc. goods, entertainment
+  share: 6.56
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  - isic-r
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: rent
+  share: 6.56
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-l
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: taxes and cesses
+  share: 0.24
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - unit-type-government
+  mapping: approximate
+  source: mospi-hces-2022-23
+  note: A payment to government, not a purchase from an industry.
+- category: clothing, bedding & footwear
+  share: 5.41
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+- category: durable goods
+  share: 7.17
+  unit: '% of monthly per capita consumption expenditure, urban India, 2022-23'
+  serves:
+  - isic-c
+  - isic-g
+  mapping: approximate
+  source: mospi-hces-2022-23
+metrics:
+  unpaid_domestic_minutes_per_person_per_day:
+    value: 125
+    unit: minutes per day, persons aged 6+, urban India
+    geo: IN-urban
+    year: 2024
+    source: mospi-tus-2024
+  unpaid_caregiving_minutes_per_person_per_day:
+    value: 29
+    unit: minutes per day, persons aged 6+, urban India
+    geo: IN-urban
+    year: 2024
+    source: mospi-tus-2024
+  unpaid_domestic_participation_pct:
+    value: 53.9
+    unit: '% of persons aged 6+ on a normal day, urban India'
+    geo: IN-urban
+    year: 2024
+    source: mospi-tus-2024
+  unpaid_caregiving_participation_pct:
+    value: 24.5
+    unit: '% of persons aged 6+ on a normal day, urban India'
+    geo: IN-urban
+    year: 2024
+    source: mospi-tus-2024
+  monthly_per_capita_consumption_expenditure:
+    value: 6459
+    unit: INR per person per month (MPCE)
+    geo: IN-urban
+    year: 2023
+    source: mospi-hces-2022-23
+ai_needs:
+- A voice-first assistant in local languages for bills, appointments and scheme paperwork.
+- Meal planning that works from what is in the kitchen and the budget.
+- 'Reminders and records for family health: symptoms, medicines, follow-ups.'
+- 'Time saved on unpaid chores, which fall mostly on women (TUS 2024: 236 minutes a day for women against 24 for
+  men on domestic services nationally).'
+sources:
+- mospi-hces-2022-23
+- mospi-tus-2024
+- icatus-2016

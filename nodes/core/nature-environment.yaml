@@ -1,0 +1,44 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: nature-environment
+name: Natural environment
+kind: natural_environment
+parent: economy
+description: Land, water, ecosystems, minerals and energy resources that the economy extracts from and returns waste
+  to. Source of the natural-resource inputs in the map.
+supplies_to:
+- id: isic-a
+  layer: nature
+  flows:
+  - type: goods_materials
+    basis: measured
+    measure:
+      name: domestic_extraction
+      value: 1480334.3
+      unit: thousand tonnes
+      geo: EU27
+      year: 2022
+    note: biomass (domestic extraction)
+  strength: high
+  coefficients:
+    share_of_total_extraction: 0.2735
+  source: eurostat-env-ac-mfa
+- id: isic-b
+  layer: nature
+  flows:
+  - type: goods_materials
+    basis: measured
+    measure:
+      name: domestic_extraction
+      value: 3931713.6
+      unit: thousand tonnes
+      geo: EU27
+      year: 2022
+    note: metal ores + non-metallic minerals + fossil energy materials (domestic extraction)
+  strength: high
+  coefficients:
+    share_of_total_extraction: 0.7265
+  source: eurostat-env-ac-mfa
+sources:
+- eurostat-env-ac-mfa
+notes: Only domestic extraction of materials (Eurostat material flow accounts, EU27, 2022) is linked so far. Water,
+  land use and emissions are gaps.

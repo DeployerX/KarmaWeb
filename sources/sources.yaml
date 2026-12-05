@@ -1,0 +1,121 @@
+# Registry of every source cited by a node. Keys are used in `sources`, `source` and `lifecycle.sources`.
+# Accessed 2026-12-05 unless noted. Licence: CC BY-SA 4.0 for this registry; each source keeps its own terms.
+isic-rev4:
+  title: ISIC Rev.4 structure (International Standard Industrial Classification of All Economic Activities)
+  publisher: United Nations Statistics Division
+  url: https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/ISIC_Rev_4_english_structure.txt
+  local_copy_or_note: data/isic_rev4_structure_UN.txt
+  accessed: '2026-12-05'
+nic-2008:
+  title: National Industrial Classification 2008 (NIC-2008)
+  publisher: Ministry of Statistics and Programme Implementation, India
+  url: https://dge.gov.in/sites/default/files/2024-05/NIC_2008.pdf
+  local_copy_or_note: Identical to ISIC Rev.4 down to 4 digits; 5-digit sub-classes are national.
+  accessed: '2026-12-05'
+naics-2022:
+  title: North American Industry Classification System 2022
+  publisher: US Census Bureau
+  url: https://www.census.gov/naics/
+  local_copy_or_note: Optional cross-reference codes.
+  accessed: '2026-12-05'
+sna-2008:
+  title: System of National Accounts 2008
+  publisher: United Nations et al.
+  url: https://unstats.un.org/unsd/nationalaccount/docs/SNA2008.pdf
+  local_copy_or_note: Source of the institutional sectors S11-S15 and S2.
+  accessed: '2026-12-05'
+eurostat-naio-cp1700:
+  title: Symmetric input-output table at basic prices (product by product), naio_10_cp1700; EU27_2020, 2020, total
+    use and imports
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/naio_10_cp1700/
+  local_copy_or_note: data/eurostat_naio_10_cp1700_EU27_2020_raw.csv and _imports_raw.csv
+  accessed: '2026-12-05'
+eurostat-sbs-sc-ovw:
+  title: Enterprise statistics by size class and NACE Rev.2 activity (from 2021), sbs_sc_ovw; EU27_2020, 2023
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/
+  local_copy_or_note: data/eurostat_sbs_sc_ovw_EU27_2023.csv
+  accessed: '2026-12-05'
+eurostat-isoc-e-diin2:
+  title: Digital intensity by NACE Rev.2 activity, isoc_e_diin2; EU27_2020, 2024
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/isoc_e_diin2/
+  local_copy_or_note: data/eurostat_isoc_e_diin2_EU27.csv
+  accessed: '2026-12-05'
+eurostat-ef-m-farmleg:
+  title: Farm indicators by legal status, ef_m_farmleg; EU27_2020, 2020
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/ef_m_farmleg/
+  local_copy_or_note: data/eurostat_ef_m_farmleg_EU27.csv
+  accessed: '2026-12-05'
+eurostat-env-ac-mfa:
+  title: Material flow accounts, env_ac_mfa, domestic extraction; EU27_2020, 2022
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/env_ac_mfa/
+  local_copy_or_note: data/eurostat_env_ac_mfa_DE_EU27_2022.csv
+  accessed: '2026-12-05'
+eurostat-nrg-bal-c:
+  title: Complete energy balances, nrg_bal_c, final consumption by user group; EU27_2020, 2022
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/
+  local_copy_or_note: data/eurostat_nrg_bal_c_EU27_2022.csv
+  accessed: '2026-12-05'
+eurostat-hbs-str-t22x:
+  title: Structure of consumption expenditure by COICOP, by age of the reference person (hbs_str_t225), by degree
+    of urbanisation (hbs_str_t226) and in total (hbs_str_t211); EU27_2020, 2020
+  publisher: Eurostat Household Budget Survey
+  url: https://ec.europa.eu/eurostat/databrowser/view/hbs_str_t225/
+  local_copy_or_note: data/eurostat_hbs_str_t22*_EU27_2020.csv
+  accessed: '2026-12-05'
+eurostat-lfsa-egai2d:
+  title: Employed persons by detailed occupation (ISCO-08 two digit level), lfsa_egai2d; EU27_2020, 2024, 15 years
+    or over
+  publisher: Eurostat Labour Force Survey
+  url: https://ec.europa.eu/eurostat/databrowser/view/lfsa_egai2d/
+  local_copy_or_note: data/eurostat_lfsa_egai2d_EU27_2024.csv
+  accessed: '2026-12-05'
+mospi-hces-2022-23:
+  title: 'Fact Sheet: Household Consumption Expenditure Survey 2022-23, Statement 5 (MPCE by item group)'
+  publisher: MoSPI, Government of India
+  url: https://mospi.gov.in/sites/default/files/publication_reports/Factsheet_HCES_2022-23.pdf
+  local_copy_or_note: data/mospi_hces_2022_23_statement5.csv
+  accessed: '2026-12-05'
+mospi-tus-2024:
+  title: 'Fact Sheet: Time Use Survey 2024 (January-December 2024)'
+  publisher: MoSPI, Government of India
+  url: https://mospi.gov.in/sites/default/files/publication_reports/TUS_Factsheet_25022025.pdf
+  local_copy_or_note: data/mospi_tus_2024_selected.csv
+  accessed: '2026-12-05'
+icatus-2016:
+  title: International Classification of Activities for Time-Use Statistics 2016
+  publisher: United Nations Statistics Division
+  url: https://unstats.un.org/unsd/demographic-social/time-use/icatus-2016/
+  local_copy_or_note: vocab/icatus_2016_used.yaml
+  accessed: '2026-12-05'
+onet-31-0:
+  title: O*NET 31.0 Database (Detailed Work Activities, Work Context)
+  publisher: National Center for O*NET Development, US Department of Labor
+  url: https://www.onetcenter.org/database.html
+  local_copy_or_note: Licensed CC BY 4.0. data/onet_31_0_work_context_selected.csv and vocab/onet_dwa_used.yaml
+    are extracts. O*NET is a trademark of the US Department of Labor, Employment and Training Administration.
+  accessed: '2026-12-05'
+nejm-ai-ambient-scribe-2025:
+  title: 'Ambient AI Scribes in Clinical Practice: A Randomized Trial (238 outpatient physicians, Nov 2024 - Jan
+    2025)'
+  publisher: NEJM AI
+  url: https://ai.nejm.org/doi/full/10.1056/AIoa2501000
+  local_copy_or_note: doi:10.1056/AIoa2501000
+  accessed: '2026-12-05'
+jama-netw-open-ai-scribe-2025:
+  title: Use of an AI Scribe and Electronic Health Record Efficiency (cohort study)
+  publisher: JAMA Network Open 2025;8(10):e2537000
+  url: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839929
+  local_copy_or_note: doi:10.1001/jamanetworkopen.2025.37000
+  accessed: '2026-12-05'
+pib-upi-decade-2026:
+  title: Press release on a decade of UPI (launched 11 April 2016; 24,162 crore transactions in FY 2025-26)
+  publisher: Press Information Bureau, Government of India, 30 April 2026
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257087&lang=1&reg=3
+  local_copy_or_note: ''
+  accessed: '2026-12-05'

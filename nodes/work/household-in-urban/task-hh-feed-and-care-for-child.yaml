@@ -1,0 +1,41 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-feed-and-care-for-child
+name: Feed and care for a child
+kind: task
+parent: wf-hh-daily-childcare
+work_mode: unpaid
+description: Feed, wash and dress a child and meet their daily physical needs.
+classification:
+  onet_dwa:
+  - 4.A.4.a.5.i.8
+  icatus:
+  - '411'
+score_inputs:
+  proxy_occupation: 39-9011.00
+  reach:
+    measure: participation_rate_pct
+    value: 24.5
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 4 (unpaid caregiving services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 1
+    basis: editorial
+    rationale: Hands-on care; there is no useful end-to-end automation.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-notice-symptoms
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: observations about the child's health
+sources:
+- onet-31-0
+- icatus-2016

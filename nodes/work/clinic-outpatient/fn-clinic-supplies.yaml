@@ -1,0 +1,6 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: fn-clinic-supplies
+name: Supplies and inventory
+kind: function
+parent: unit-clinic-outpatient
+description: Keeping consumables and equipment available.

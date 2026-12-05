@@ -1,0 +1,21 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-u
+name: Activities of extraterritorial organizations and bodies
+kind: industry
+level: sector
+parent: economy
+description: International organisations and embassies located in a territory but belonging to the rest of the world
+  in the accounts. This node groups units that do similar work; it is a classification layer, not a unit of work.
+codes:
+  isic: U
+  isic_divisions: '99'
+  nic: U
+typical_units:
+- name: international organisation office
+- name: embassy
+sources:
+- isic-rev4
+- nic-2008
+- eurostat-naio-cp1700
+notes: NIC 2008 sections and divisions are identical to ISIC Rev.4 (checked in data/code_verification.md). No intermediate
+  flows are published for section U in the input-output table.

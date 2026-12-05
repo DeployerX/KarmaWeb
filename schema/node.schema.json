@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DeployerX/KarmaWeb/schema/node.schema.json",
+  "title": "KarmaWeb node",
+  "description": "One YAML file under nodes/ describes one node. The core unit of KarmaWeb is work: units (who) do functions, which break into workflows, which break into tasks. Industries (ISIC/NIC) group units that do similar work. Value flows are attributes on links.",
+  "type": "object",
+  "required": ["id", "name", "kind", "parent", "description"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 2},
+    "kind": {
+      "enum": ["economy", "unit_type", "natural_environment", "industry", "unit", "function", "workflow", "task"],
+      "description": "economy: the root. unit_type: household, business, government, nonprofit, rest_of_world. natural_environment: the source of natural-resource inputs. industry: an ISIC/NIC grouping of units doing similar work (classification layer). unit: an archetype of one unit (a clinic, a household segment). function: a kind of work a unit does (cooking, billing). workflow: an ordered set of tasks that produces one output. task: the smallest action in the map."
+    },
+    "parent": {"type": ["string", "null"], "description": "Hierarchy parent. economy has none. unit -> unit_type; function -> unit; workflow -> function; task -> workflow; industry -> industry or economy."},
+    "description": {"type": "string", "minLength": 10},
+    "unit_type": {"enum": ["household", "business", "government", "nonprofit", "rest_of_world"], "description": "Required for kind=unit_type and kind=unit. SNA 2008 institutional sectors: business = S11+S12, government = S13, household = S14, nonprofit = S15 (NPISH), rest_of_world = S2."},
+    "sna": {"type": "array", "items": {"enum": ["S11", "S12", "S13", "S14", "S15", "S2"]}},
+    "level": {"enum": ["sector", "division", "class"], "description": "For kind=industry: ISIC Rev.4 section, division or class."},
+    "codes": {"$ref": "#/$defs/codes"},
+    "industries": {"type": "array", "items": {"$ref": "#/$defs/id"}, "description": "For kind=unit: the industry nodes this unit archetype belongs to."},
+    "typical_units": {"type": "array", "items": {"type": "object", "required": ["name"], "additionalProperties": false, "properties": {"name": {"type": "string"}, "example": {"type": "string"}}}},
+    "segment": {"$ref": "#/$defs/segment"},
+    "spending_links": {"type": "array", "items": {"$ref": "#/$defs/spending_link"}, "description": "For household units: published spending shares, each mapped to the industries that serve it."},
+    "metrics": {"type": "object", "additionalProperties": {"$ref": "#/$defs/metric"}, "description": "Published context numbers (unit counts, digital use, time use). Never estimates."},
+    "ai_needs": {"type": "array", "items": {"type": "string"}, "description": "Plain statements of where AI or automation could help. Editorial; not data."},
+    "country_variants": {"type": "array", "items": {"$ref": "#/$defs/country_variant"}},
+
+    "supplies_to": {"type": "array", "items": {"$ref": "#/$defs/link"}, "description": "Sector layer: value flows from this node to the target."},
+    "depends_on": {"type": "array", "items": {"$ref": "#/$defs/link"}, "description": "Sector layer: mirror of supplies_to on the receiving side."},
+    "outputs_to": {"type": "array", "items": {"$ref": "#/$defs/link"}, "description": "Work layer: the output of this task or workflow is an input to the target. Cycles are allowed."},
+    "inputs_from": {"type": "array", "items": {"$ref": "#/$defs/link"}, "description": "Work layer: mirror of outputs_to on the receiving side."},
+
+    "work_mode": {"enum": ["paid", "unpaid", "mixed"], "description": "For tasks and workflows: is the labour paid or unpaid (for example household care)?"},
+    "classification": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "onet_dwa": {"type": "array", "items": {"type": "string", "pattern": "^4\\.A\\.[0-9]\\.[a-z]\\.[0-9]+\\.[a-z]+\\.[0-9]+$"}, "description": "O*NET Detailed Work Activity element IDs (O*NET 31.0)."},
+        "onet_gwa": {"type": "array", "items": {"type": "string", "pattern": "^4\\.A\\.[0-9]\\.[a-z]\\.[0-9]+$"}, "description": "O*NET Generalized Work Activity element IDs."},
+        "icatus": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]{2,3}$"}, "description": "ICATUS 2016 (UN) activity codes, used for unpaid household work."}
+      }
+    },
+    "score_inputs": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "proxy_occupation": {"type": "string", "pattern": "^[0-9]{2}-[0-9]{4}\\.[0-9]{2}$", "description": "O*NET-SOC code whose Work Context values stand in for repetitiveness and manual effort. For unpaid work it is the closest paid equivalent."},
+        "reach": {
+          "type": "object", "required": ["measure", "value", "geo", "year", "source"], "additionalProperties": false,
+          "properties": {
+            "measure": {"enum": ["employed_share_pct", "participation_rate_pct"], "description": "Paid work: share of employed persons in the mapped occupation group. Unpaid work: share of the population doing the activity division on a normal day."},
+            "value": {"type": "number", "minimum": 0, "maximum": 100},
+            "geo": {"type": "string"}, "year": {"type": "integer"},
+            "granularity": {"enum": ["occupation_group", "activity_division"], "description": "The published figure covers a group wider than this task, so it is an upper bound."},
+            "mapping": {"type": "string"}, "source": {"type": "string"}
+          }
+        },
+        "ai_automatability": {
+          "type": "object", "required": ["value", "basis", "rationale"], "additionalProperties": false,
+          "properties": {"value": {"type": "integer", "minimum": 1, "maximum": 5}, "basis": {"const": "editorial"}, "rationale": {"type": "string", "minLength": 10}}
+        }
+      }
+    },
+    "lifecycle": {"$ref": "#/$defs/lifecycle"},
+    "sources": {"type": "array", "items": {"type": "string"}, "description": "Keys in sources/sources.yaml."},
+    "notes": {"type": "string"}
+  },
+  "allOf": [
+    {"if": {"properties": {"kind": {"const": "economy"}}}, "then": {"properties": {"parent": {"type": "null"}}}, "else": {"properties": {"parent": {"type": "string"}}}},
+    {"if": {"properties": {"kind": {"enum": ["unit_type", "unit"]}}}, "then": {"required": ["unit_type"]}},
+    {"if": {"properties": {"kind": {"const": "industry"}}}, "then": {"required": ["level", "codes"]}},
+    {"if": {"properties": {"kind": {"const": "unit"}}}, "then": {"required": ["industries"]}},
+    {"if": {"properties": {"kind": {"const": "task"}}}, "then": {"required": ["work_mode", "classification", "score_inputs", "lifecycle"]}},
+    {"if": {"properties": {"kind": {"const": "workflow"}}}, "then": {"required": ["work_mode"]}}
+  ],
+
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "codes": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "isic": {"type": "string", "description": "ISIC Rev.4 code: section letter, division, group or class."},
+        "isic_divisions": {"type": "string", "description": "Divisions covered by a section, e.g. 86-88."},
+        "nic": {"type": "string", "description": "India NIC 2008 code (identical to ISIC Rev.4 down to 4 digits)."},
+        "nic_subclass": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]{5}$"}},
+        "naics": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]{4,6}$"}, "description": "Optional NAICS 2022 codes."}
+      }
+    },
+    "segment": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "country": {"type": "string", "pattern": "^[A-Z]{2}$"},
+        "location": {"enum": ["village", "town", "metro", "rural", "urban", "city", "any"]},
+        "life_stage": {"enum": ["student", "young_adult", "young_couple", "family_with_kids", "joint_family", "retiree", "any"]},
+        "household_size": {"type": "string"},
+        "culture_region": {"type": "string"},
+        "proxy_note": {"type": "string"}
+      }
+    },
+    "spending_link": {
+      "type": "object", "required": ["category", "share", "unit", "serves", "source", "mapping"], "additionalProperties": false,
+      "properties": {
+        "category": {"type": "string"}, "share": {"type": "number", "minimum": 0}, "unit": {"type": "string"},
+        "serves": {"type": "array", "items": {"$ref": "#/$defs/id"}, "minItems": 1},
+        "subtotal_of": {"type": "string"},
+        "mapping": {"enum": ["direct", "approximate"], "description": "approximate = an editorial mapping from the survey category to ISIC sections, not an official concordance."},
+        "source": {"type": "string"}, "note": {"type": "string"}
+      }
+    },
+    "metric": {
+      "type": "object", "required": ["value", "unit", "geo", "year", "source"], "additionalProperties": false,
+      "properties": {"value": {"type": ["number", "null"]}, "unit": {"type": "string"}, "geo": {"type": "string"}, "year": {"type": "integer"}, "source": {"type": "string"}, "note": {"type": "string"}}
+    },
+    "country_variant": {
+      "type": "object", "required": ["country"], "additionalProperties": false,
+      "properties": {"country": {"type": "string", "pattern": "^[A-Z]{2}$"}, "codes": {"$ref": "#/$defs/codes"}, "notes": {"type": "string"}, "maintainers": {"type": "array", "items": {"type": "string"}}, "sources": {"type": "array", "items": {"type": "string"}}}
+    },
+    "flow": {
+      "type": "object", "required": ["type", "basis"], "additionalProperties": false,
+      "description": "One kind of value that moves along a link.",
+      "properties": {
+        "type": {"enum": ["money", "goods_materials", "time_labour", "energy", "information", "trust"]},
+        "paid": {"type": "boolean", "description": "For time_labour only: true = paid work, false = unpaid (for example household care)."},
+        "basis": {"enum": ["measured", "proxy", "qualitative"], "description": "measured = a published number sits in `measure`. proxy = a published number that stands in for this flow. qualitative = stated from the definition of the nodes; no number."},
+        "measure": {"type": "object", "required": ["name", "value", "unit"], "additionalProperties": false, "properties": {"name": {"type": "string"}, "value": {"type": "number"}, "unit": {"type": "string"}, "geo": {"type": "string"}, "year": {"type": "integer"}}},
+        "note": {"type": "string"}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"const": "time_labour"}}}, "then": {"required": ["paid"]}},
+        {"if": {"properties": {"basis": {"enum": ["measured", "proxy"]}}}, "then": {"required": ["measure"]}}
+      ]
+    },
+    "link": {
+      "type": "object", "required": ["id", "flows"], "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "layer": {"enum": ["intermediate", "labour", "consumption", "export", "import", "nature", "energy"], "description": "Sector layer only: which part of the national accounts the link comes from."},
+        "flows": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/flow"}},
+        "strength": {"enum": ["high", "medium", "low", "unrated"], "description": "Qualitative band. For measured sector links the rule is in docs/links-method.md."},
+        "coefficients": {"type": "object", "additionalProperties": {"type": "number"}, "description": "Named shares behind the band, as published or computed from published cells."},
+        "artifact": {"type": "string", "description": "Work layer: what is handed over (a request, an invoice, a prescription)."},
+        "source": {"type": "string"}, "note": {"type": "string"}
+      }
+    },
+    "lifecycle": {
+      "type": "object", "required": ["stage", "note"], "additionalProperties": false,
+      "description": "Where this action stands in how human work evolves. Git history records each change.",
+      "properties": {
+        "stage": {"enum": ["active", "improved", "automated", "merged", "obsolete", "emerging"],
+                  "description": "active: done by people as usual. improved: still done by people but with better tools. automated: a machine does it end to end, people only supervise. merged: folded into another action (merged_into). obsolete: no longer needed or replaced (replaced_by). emerging: new, not yet widespread."},
+        "since": {"type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$", "description": "When this stage began, as precisely as the evidence allows. Required for every stage except active, where it can be left out if unknown."},
+        "merged_into": {"$ref": "#/$defs/id"},
+        "replaced_by": {"$ref": "#/$defs/id"},
+        "note": {"type": "string", "minLength": 5},
+        "evidence": {"enum": ["cited", "plausible"], "description": "cited = a source in `sources` supports the stage. plausible = reasoned from common knowledge; needs a citation."},
+        "sources": {"type": "array", "items": {"type": "string"}}
+      },
+      "allOf": [
+        {"if": {"properties": {"stage": {"enum": ["improved", "automated", "merged", "obsolete", "emerging"]}}}, "then": {"required": ["since"]}},
+        {"if": {"properties": {"stage": {"const": "merged"}}}, "then": {"required": ["merged_into"]}},
+        {"if": {"properties": {"stage": {"const": "obsolete"}}}, "then": {"anyOf": [{"required": ["replaced_by"]}, {"properties": {"note": {"minLength": 30}}}]}},
+        {"if": {"required": ["evidence"], "properties": {"evidence": {"const": "cited"}}}, "then": {"required": ["sources"]}}
+      ]
+    }
+  }
+}

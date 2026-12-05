@@ -1,0 +1,49 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-send-appointment-reminder
+name: Send an appointment reminder
+kind: task
+parent: wf-clinic-book-appointment
+work_mode: paid
+description: Notify the patient of the time and place shortly before the visit.
+classification:
+  onet_dwa:
+  - 4.A.4.a.3.c.7
+score_inputs:
+  proxy_occupation: 43-4171.00
+  reach:
+    measure: employed_share_pct
+    value: 1.76
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 4226 Receptionists (general), in group 42 Customer services clerks
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: A message sent on a timer from calendar data.
+lifecycle:
+  stage: automated
+  note: Reminders by text message or automated call are widely sent by software; staff only handle replies. The
+    year is approximate and needs a citation.
+  evidence: plausible
+  since: '2010'
+outputs_to:
+- id: task-hh-accompany-to-clinic
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+    note: A reminder from the clinic is a prompt the household acts on.
+  strength: unrated
+  artifact: reminder message
+inputs_from:
+- id: task-clinic-schedule-appointment
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: confirmed slot
+sources:
+- onet-31-0

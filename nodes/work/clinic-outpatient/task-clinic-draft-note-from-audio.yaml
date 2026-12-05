@@ -1,0 +1,45 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-draft-note-from-audio
+name: Draft the visit note from the consultation audio
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Software listens to the consultation and drafts the note for the clinician to edit and sign.
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.k.4
+  - 4.A.3.b.6.h.16
+score_inputs:
+  proxy_occupation: 43-6013.00
+  reach:
+    measure: employed_share_pct
+    value: 6.59
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3344 Medical secretaries, in group 33 Business and administration associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Speech-to-text plus summarising is the core of current ambient scribe products; errors mean review
+      is required.
+lifecycle:
+  stage: emerging
+  note: A randomised trial of 238 outpatient physicians (November 2024 to January 2025) found one ambient AI scribe
+    cut time in note by 9.5% against usual care and another showed no significant change; clinicians reported occasional
+    clinically significant inaccuracies.
+  evidence: cited
+  since: '2024'
+  sources:
+  - nejm-ai-ambient-scribe-2025
+  - jama-netw-open-ai-scribe-2025
+outputs_to:
+- id: task-clinic-document-visit
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: draft visit note
+sources:
+- onet-31-0

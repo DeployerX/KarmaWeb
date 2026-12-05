@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-clinic-hire-staff
+name: Hire and roster staff
+kind: workflow
+parent: fn-clinic-staffing
+work_mode: paid
+description: Recruit, hire and schedule clinic staff.

@@ -1,0 +1,20 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: isic-47
+name: Retail trade, except of motor vehicles and motorcycles
+kind: industry
+level: division
+parent: isic-g
+description: Selling goods to the public from stores, stalls, markets and online.
+codes:
+  isic: '47'
+  nic: '47'
+metrics:
+  micro_enterprises:
+    value: 3147809.0
+    unit: enterprises with 0-9 persons employed (NACE G47)
+    geo: EU27
+    year: 2023
+    source: eurostat-sbs-sc-ovw
+sources:
+- isic-rev4
+- nic-2008

@@ -1,0 +1,44 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-code-visit-for-billing
+name: Code the visit for billing
+kind: task
+parent: wf-clinic-bill-visit
+work_mode: paid
+description: Turn the note into billable items and codes.
+classification:
+  onet_dwa:
+  - 4.A.4.c.1.c.3
+score_inputs:
+  proxy_occupation: 31-9092.00
+  reach:
+    measure: employed_share_pct
+    value: 3.07
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3256 Medical assistants, in group 32 Health associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: Coding from a structured note is rule-heavy and suited to assisted coding.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-issue-invoice
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: billable items
+inputs_from:
+- id: task-clinic-document-visit
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: visit note
+sources:
+- onet-31-0

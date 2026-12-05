@@ -1,0 +1,23 @@
+nrg_bal_code,label,siec,year,unit,value
+FC_E,Final consumption - energy use,TOTAL,2022,TJ,37760249.88
+FC_IND_E,Final consumption - industry sector - energy use,TOTAL,2022,TJ,9500161.998
+FC_IND_IS_E,Final consumption - industry sector - iron and steel - energy use,TOTAL,2022,TJ,952525.257
+FC_IND_CPC_E,Final consumption - industry sector - chemical and petrochemical - energy use,TOTAL,2022,TJ,1922625.604
+FC_IND_NFM_E,Final consumption - industry sector - non-ferrous metals - energy use,TOTAL,2022,TJ,329669.862
+FC_IND_NMM_E,Final consumption - industry sector - non-metallic minerals - energy use,TOTAL,2022,TJ,1377898.49
+FC_IND_TE_E,Final consumption - industry sector - transport equipment - energy use,TOTAL,2022,TJ,296540.131
+FC_IND_MAC_E,Final consumption - industry sector - machinery - energy use,TOTAL,2022,TJ,652846.988
+FC_IND_MQ_E,Final consumption - industry sector - mining and quarrying - energy use,TOTAL,2022,TJ,152966.562
+FC_IND_FBT_E,"Final consumption - industry sector - food, beverages and tobacco - energy use",TOTAL,2022,TJ,1159021.59
+FC_IND_PPP_E,"Final consumption - industry sector - paper, pulp and printing - energy use",TOTAL,2022,TJ,1225399.646
+FC_IND_WP_E,Final consumption - industry sector - wood and wood products - energy use,TOTAL,2022,TJ,368850.088
+FC_IND_CON_E,Final consumption - industry sector - construction - energy use,TOTAL,2022,TJ,433544.17
+FC_IND_TL_E,Final consumption - industry sector - textile and leather - energy use,TOTAL,2022,TJ,130633.641
+FC_IND_NSP_E,Final consumption - industry sector - not elsewhere specified - energy use,TOTAL,2022,TJ,481952.657
+FC_TRA_E,Final consumption - transport sector - energy use,TOTAL,2022,TJ,11745015.448
+FC_OTH_E,Final consumption - other sectors - energy use,TOTAL,2022,TJ,16515072.432
+FC_OTH_CP_E,Final consumption - other sectors - commercial and public services - energy use,TOTAL,2022,TJ,5020331.181
+FC_OTH_HH_E,Final consumption - other sectors - households - energy use,TOTAL,2022,TJ,10123918.256
+FC_OTH_AF_E,Final consumption - other sectors - agriculture and forestry - energy use,TOTAL,2022,TJ,1142997.389
+FC_OTH_FISH_E,Final consumption - other sectors - fishing - energy use,TOTAL,2022,TJ,56788.617
+FC_OTH_NSP_E,Final consumption - other sectors - not elsewhere specified - energy use,TOTAL,2022,TJ,171036.993

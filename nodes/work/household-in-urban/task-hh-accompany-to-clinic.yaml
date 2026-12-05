@@ -1,0 +1,62 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-accompany-to-clinic
+name: Accompany the patient to the clinic
+kind: task
+parent: wf-hh-care-for-sick-member
+work_mode: unpaid
+description: Travel with a child or dependent adult and stay for the visit.
+classification:
+  onet_dwa:
+  - 4.A.3.a.4.a.9
+  icatus:
+  - '442'
+  - '443'
+score_inputs:
+  proxy_occupation: 31-1122.00
+  reach:
+    measure: participation_rate_pct
+    value: 24.5
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 4 (unpaid caregiving services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 1
+    basis: editorial
+    rationale: Physical presence and care; only the travel booking can be automated.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-collect-patient-details
+  flows:
+  - type: information
+    basis: qualitative
+  - type: time_labour
+    basis: proxy
+    paid: false
+    measure:
+      name: unpaid_caregiving_minutes_per_person_per_day
+      value: 29
+      unit: minutes per day, persons aged 6+, urban India
+      geo: IN-urban
+      year: 2024
+    note: Unpaid caregiving time is the size of this flow; the figure covers all caregiving, not only accompanying.
+  strength: unrated
+  artifact: the patient and their details
+inputs_from:
+- id: task-clinic-send-appointment-reminder
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+    note: A reminder from the clinic is a prompt the household acts on.
+  strength: unrated
+  artifact: reminder message
+sources:
+- onet-31-0
+- icatus-2016

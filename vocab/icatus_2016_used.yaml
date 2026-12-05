@@ -1,0 +1,31 @@
+source: icatus-2016
+note: ICATUS 2016 activity codes used by household tasks. Titles are the UN's wording. Divisions 3 and 4 cover unpaid
+  domestic and caregiving services.
+codes:
+  '31': Food and meals management and preparation
+  '311': Preparing meals/snacks
+  '312': Serving meals/snacks
+  '313': Cleaning up after food preparation/meals/snacks
+  '314': Storing, arranging, preserving food stocks
+  '319': Other activities related to food and meals management and preparation
+  '32': Cleaning and maintaining of own dwelling and surroundings
+  '321': Indoor cleaning
+  '323': Recycling and disposal of garbage
+  '34': Care and maintenance of textiles and footwear
+  '341': Hand/machine-washing
+  '342': Drying; hanging out, bringing in wash
+  '343': Ironing/pressing/folding
+  '35': Household management for own final use
+  '351': Paying household bills
+  '352': Budgeting, planning, organizing duties and activities in the household
+  '37': Shopping for own household and family members
+  '371': Shopping for/purchasing of goods and related activities
+  '41': Childcare and instruction
+  '411': Caring for children including feeding, cleaning, physical care
+  '412': Providing medical care to children
+  '416': Minding children (passive care)
+  '42': Care for dependent adults
+  '422': Assisting dependent adults with medical care
+  '426': Meetings and arrangements with adult care service providers
+  '442': Accompanying own children
+  '443': Accompanying dependent adults

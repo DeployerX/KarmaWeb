@@ -1,0 +1,44 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-prepare-staff-schedule
+name: Prepare the staff roster
+kind: task
+parent: wf-clinic-hire-staff
+work_mode: paid
+description: Assign people to days and sessions.
+classification:
+  onet_dwa:
+  - 4.A.4.b.1.f.2
+score_inputs:
+  proxy_occupation: 11-9111.00
+  reach:
+    measure: employed_share_pct
+    value: 1.78
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 1342 Health services managers, in group 13 Production and specialised services managers
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 4
+    basis: editorial
+    rationale: A constraint-satisfaction task over availability and leave.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-clinic-schedule-appointment
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: clinician availability
+inputs_from:
+- id: task-clinic-hire-staff
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: new team member's availability
+sources:
+- onet-31-0

@@ -1,0 +1,55 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-notice-symptoms
+name: Notice symptoms in a family member
+kind: task
+parent: wf-hh-care-for-sick-member
+work_mode: unpaid
+description: Spot that someone is unwell and judge how serious it looks.
+classification:
+  onet_dwa:
+  - 4.A.1.a.2.e.5
+  icatus:
+  - '412'
+  - '422'
+score_inputs:
+  proxy_occupation: 31-1122.00
+  reach:
+    measure: participation_rate_pct
+    value: 24.5
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 4 (unpaid caregiving services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Trackers and symptom checkers can prompt, but noticing a person's change is mostly human attention.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: task-hh-book-clinic-appointment
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: symptoms and urgency
+inputs_from:
+- id: task-hh-give-medication-as-prescribed
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: how the patient is recovering
+- id: task-hh-feed-and-care-for-child
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: observations about the child's health
+sources:
+- onet-31-0
+- icatus-2016

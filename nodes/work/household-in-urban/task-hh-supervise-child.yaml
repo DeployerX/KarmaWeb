@@ -1,0 +1,34 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-supervise-child
+name: Supervise a child
+kind: task
+parent: wf-hh-daily-childcare
+work_mode: unpaid
+description: Keep watch over a child at home or play.
+classification:
+  onet_dwa:
+  - 4.A.1.a.2.f.6
+  icatus:
+  - '416'
+score_inputs:
+  proxy_occupation: 39-9011.00
+  reach:
+    measure: participation_rate_pct
+    value: 24.5
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 4 (unpaid caregiving services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 2
+    basis: editorial
+    rationale: Monitoring tools exist but supervision is attention and judgement.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+sources:
+- onet-31-0
+- icatus-2016

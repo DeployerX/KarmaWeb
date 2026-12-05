@@ -1,0 +1,46 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-refer-patient
+name: Refer the patient onward
+kind: task
+parent: wf-clinic-prescribe-and-refer
+work_mode: paid
+description: Send the patient to a specialist, hospital or lab.
+classification:
+  onet_dwa:
+  - 4.A.4.a.5.a.2
+score_inputs:
+  proxy_occupation: 29-1215.00
+  reach:
+    measure: employed_share_pct
+    value: 3.11
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 2211 Generalist medical practitioners, in group 22 Health professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Letters and routing can be generated; choosing where to refer takes judgement.
+lifecycle:
+  stage: active
+  note: Done by people with ordinary tools.
+  evidence: plausible
+outputs_to:
+- id: unit-type-business
+  flows:
+  - type: information
+    basis: qualitative
+  - type: trust
+    basis: qualitative
+  strength: unrated
+  artifact: referral letter to another provider
+inputs_from:
+- id: task-clinic-examine-and-diagnose
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: diagnosis
+sources:
+- onet-31-0

@@ -1,0 +1,60 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-hh-pay-bill-digital
+name: Pay a bill from a phone
+kind: task
+parent: wf-hh-pay-bills
+work_mode: unpaid
+description: Pay a utility, school or other bill through a payments app or net banking.
+classification:
+  onet_dwa:
+  - 4.A.4.c.1.c.4
+  icatus:
+  - '351'
+score_inputs:
+  proxy_occupation: 43-3031.00
+  reach:
+    measure: participation_rate_pct
+    value: 53.9
+    geo: IN-urban
+    year: 2024
+    granularity: activity_division
+    mapping: ICATUS division 3 (unpaid domestic services for household members); the whole division, so an upper
+      bound for this task
+    source: mospi-tus-2024
+  ai_automatability:
+    value: 5
+    basis: editorial
+    rationale: A scripted transaction; recurring bills can be set to pay themselves.
+lifecycle:
+  stage: improved
+  note: The same payment, still started by a person, but done from a phone in minutes. UPI launched on 11 April
+    2016; PIB reports 24,162 crore UPI transactions in FY 2025-26.
+  evidence: cited
+  since: '2016'
+  sources:
+  - pib-upi-decade-2026
+outputs_to:
+- id: task-hh-track-household-budget
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: payment confirmation
+- id: unit-type-business
+  flows:
+  - type: money
+    basis: qualitative
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: payment to a utility or other biller
+inputs_from:
+- id: task-hh-track-household-budget
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: bill due
+sources:
+- onet-31-0
+- icatus-2016

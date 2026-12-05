@@ -1,0 +1,47 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: task-clinic-record-vitals
+name: Record vital signs
+kind: task
+parent: wf-clinic-consultation
+work_mode: paid
+description: Measure and write down blood pressure, pulse, temperature and weight.
+classification:
+  onet_dwa:
+  - 4.A.3.b.6.k.3
+score_inputs:
+  proxy_occupation: 31-9092.00
+  reach:
+    measure: employed_share_pct
+    value: 3.07
+    geo: EU27
+    year: 2024
+    granularity: occupation_group
+    mapping: ISCO-08 3256 Medical assistants, in group 32 Health associate professionals
+    source: eurostat-lfsa-egai2d
+  ai_automatability:
+    value: 3
+    basis: editorial
+    rationale: Devices can send readings straight to the record; the measurement itself still needs hands and a
+      patient.
+lifecycle:
+  stage: improved
+  note: Digital monitors and thermometers replace manual cuffs and mercury devices, and some push readings to the
+    record. People still take the measurement. The year is approximate and needs a citation.
+  evidence: plausible
+  since: '2010'
+outputs_to:
+- id: task-clinic-take-history
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: vital signs
+inputs_from:
+- id: task-clinic-create-patient-record
+  flows:
+  - type: information
+    basis: qualitative
+  strength: unrated
+  artifact: patient record
+sources:
+- onet-31-0

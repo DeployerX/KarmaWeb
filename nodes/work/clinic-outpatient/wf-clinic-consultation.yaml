@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-clinic-consultation
+name: Run a consultation
+kind: workflow
+parent: fn-clinic-clinical-care
+work_mode: paid
+description: Vitals, history, examination, explanation and documentation of one visit.

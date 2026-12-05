@@ -1,0 +1,7 @@
+# KarmaWeb node. Licence: CC BY-SA 4.0 (see ../../LICENSE). Schema: schema/node.schema.json
+id: wf-hh-do-laundry
+name: Do the laundry
+kind: workflow
+parent: fn-hh-home-upkeep
+work_mode: unpaid
+description: Wash, dry, iron and fold clothes.
