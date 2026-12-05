@@ -57,6 +57,4 @@ jobs:
           git -C "${work}" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C "${work}" add karmaweb.json
           git -C "${work}" commit -m "Publish karmaweb.json"
-          git -C "${work}" remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          git -C "${work}" config http.https://github.com/.extraheader "AUTHORIZATION: bearer ${GITHUB_TOKEN}"
-          git -C "${work}" push --force origin HEAD:data
+          git -C "${work}" push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:data
